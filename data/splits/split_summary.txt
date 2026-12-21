@@ -1,0 +1,13 @@
+Patient-level split  seed=20261202  trials=5000  score=0.0403
+Images 10486, patients 5840
+
+split  patients  images   frac       Mass     Nodule  Pneumonia      Edema   Fibrosis  No Findin
+all        5840   10486  1.000      0.226      0.232      0.136      0.196      0.161      0.191
+train      4100    7341  0.700      0.226      0.232      0.137      0.197      0.163      0.190
+                         count       1657       1704       1003       1443       1197       1393
+val         893    1572  0.150      0.231      0.234      0.133      0.194      0.149      0.195
+                         count        363        368        209        305        235        307
+test        847    1573  0.150      0.226      0.231      0.139      0.193      0.161      0.191
+                         count        355        364        219        304        254        300
+
+Patient overlap: train&val=0 train&test=0 val&test=0

@@ -1,0 +1,6 @@
+results/*.txt
+results/*.csv
+results/*.png
+results/*.npy
+__pycache__/
+*.pyc

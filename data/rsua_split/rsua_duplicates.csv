@@ -1,0 +1,10 @@
+image,mask,class,dataset_index,split,hash
+Covid/images/CXR_Images_67.bmp,Covid/masks/CXR_Mask_67.bmp,Covid,171,train,164f3230b746c6dc6d4787e2eb703ab9
+Covid/images/CXR_Images_50.bmp,Covid/masks/CXR_Mask_50.bmp,Covid,153,val,164f3230b746c6dc6d4787e2eb703ab9
+Non_Covid_Pneumonia/images/CXR_Images_281.bmp,Non_Covid_Pneumonia/masks/CXR_Mask_281.bmp,Non_Covid_Pneumonia,280,train,b7349f31684e33f3855af688c92d7b22
+Non_Covid_Pneumonia/images/CXR_Images_264.bmp,Non_Covid_Pneumonia/masks/CXR_Mask_264.bmp,Non_Covid_Pneumonia,263,val,b7349f31684e33f3855af688c92d7b22
+Non_Covid_Pneumonia/images/CXR_Images_270.bmp,Non_Covid_Pneumonia/masks/CXR_Mask_270.bmp,Non_Covid_Pneumonia,269,test,b7349f31684e33f3855af688c92d7b22
+Non_Covid_Pneumonia/images/CXR_Images_266.bmp,Non_Covid_Pneumonia/masks/CXR_Mask_266.bmp,Non_Covid_Pneumonia,265,val,e0c6a6cc0a6d8da9a61c875c29026c0c
+Non_Covid_Pneumonia/images/CXR_Images_274.bmp,Non_Covid_Pneumonia/masks/CXR_Mask_274.bmp,Non_Covid_Pneumonia,273,val,e0c6a6cc0a6d8da9a61c875c29026c0c
+Covid/images/CXR_Images_185.bmp,Covid/masks/CXR_Mask_185.bmp,Covid,95,train,fe4590f50b0d36221c8c84f9781834b6
+Covid/images/CXR_Images_195.bmp,Covid/masks/CXR_Mask_195.bmp,Covid,106,test,fe4590f50b0d36221c8c84f9781834b6

@@ -1,0 +1,6 @@
+,Mass,Nodule,Pneumonia,Edema,Fibrosis
+Mass,0,560,71,118,117
+Nodule,560,0,70,122,166
+Pneumonia,71,70,0,340,11
+Edema,118,122,340,0,9
+Fibrosis,117,166,11,9,0

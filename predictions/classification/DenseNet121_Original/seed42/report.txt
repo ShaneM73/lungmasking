@@ -1,0 +1,49 @@
+==================================================================
+  FINAL REPORT
+  Backbone : densenet121
+  Setting  : Original
+  Date     : 2026-12-02 19:36
+==================================================================
+
+  Run Info:
+    Best epoch      : 6  (val macro F1 = 0.5228)
+    Best checkpoint : /path/to/MEDSAM/classification/runs/DenseNet121_Original/seed42/best_checkpoint.pth
+    Early stopping  : Epoch 11 (patience=5)
+    Total runtime   : 0h 16m 22s
+
+  Command:
+    python backbone_switch_multilabel5.py \
+      --backbone densenet121 \
+      --setting 1 \
+      --train_csv /path/to/MEDSAM/classification/splits/setting1/train.csv \
+      --val_csv /path/to/MEDSAM/classification/splits/setting1/val.csv \
+      --test_csv /path/to/MEDSAM/classification/splits/setting1/test.csv \
+      --out_dir /path/to/MEDSAM/classification/runs/DenseNet121_Original/seed42 \
+      --epochs 30 \
+      --batch_size 16 \
+      --lr 0.0001 \
+      --seed 42 \
+      --num_workers 8 \
+      --patience 5 \
+      --persistent_workers
+
+  Per-Class Results (Test Set):
+  Class               AUC  Precision   Recall       F1  Threshold
+  ----------------------------------------------------------------
+  Mass             0.7546     0.5625   0.4310   0.4880       0.59
+  Nodule           0.7309     0.3887   0.6429   0.4845       0.40
+  Pneumonia        0.6829     0.2345   0.5342   0.3259       0.66
+  Edema            0.8927     0.5608   0.7434   0.6393       0.66
+  Fibrosis         0.8200     0.4167   0.6693   0.5136       0.63
+  No Finding       0.7169     0.4581   0.3100   0.3698  (derived)
+
+  Aggregate:
+    Macro AUC : 0.7762
+    Macro F1  : 0.4903
+    Macro P   : 0.4326
+    Macro R   : 0.6042
+    Micro F1  : 0.4891
+    Micro P   : 0.4121
+    Micro R   : 0.6016
+
+==================================================================

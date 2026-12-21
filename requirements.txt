@@ -1,0 +1,12 @@
+# Versions used by the authors (Python 3.10). Analysis scripts need only numpy, pandas, scipy, matplotlib.
+numpy==2.2.6
+pandas==2.3.3
+scipy==1.15.2
+matplotlib==3.10.9
+scikit-image==0.25.2
+scikit-learn==1.7.2
+pillow==12.1.1
+tqdm==4.67.1
+torch==2.6.0
+torchvision==0.21.0
+# segmentation fine-tuning only: monai, opencv-python, and the MedSAM code (https://github.com/bowang-lab/MedSAM)

@@ -1,0 +1,40 @@
+--- Full NIH ChestX-ray14: 112120 images, 30805 patients
+  images/patient: median 1, mean 3.64, max 184, patients with >1 image 43.2%
+  age median 49 (IQR 35-59); male 56.5%; AP 40.0%
+  Mass          5782 (5.2%)
+  Nodule        6331 (5.6%)
+  Pneumonia     1431 (1.3%)
+  Edema         2303 (2.1%)
+  Fibrosis      1686 (1.5%)
+  No Finding   60361 (53.8%)
+--- Curated subset: 10486 images, 5840 patients
+  images/patient: median 1, mean 1.80, max 41, patients with >1 image 31.7%
+  age median 50 (IQR 36-60); male 56.6%; AP 43.6%
+  Mass          2375 (22.6%)
+  Nodule        2436 (23.2%)
+  Pneumonia     1431 (13.6%)
+  Edema         2052 (19.6%)
+  Fibrosis      1686 (16.1%)
+  No Finding    2000 (19.1%)
+
+Curated subset, number of the five target labels per image:
+Finding Labels
+0    2000
+1    7079
+2    1323
+3      81
+4       3
+Abnormal images (>=1 target label): 8486; of these with >=1 additional non-target NIH label: 4785 (56.4%)
+No Finding images (label string exactly "No Finding"): 2000
+Images with neither a target label nor No Finding: 0
+
+Available in full NIH vs selected:
+  Mass       available   5782   in subset 2375
+  Nodule     available   6331   in subset 2436
+  Pneumonia  available   1431   in subset 1431
+  Edema      available   2303   in subset 2052
+  Fibrosis   available   1686   in subset 1686
+
+Submitted image-level split: patients train 4535, val 1330, test 1334
+  test patients also in train: 647 (48.5%); also in train or val: 703 (52.7%)
+  {'New_Training2025.csv': 7340, 'New_Validation2025.csv': 1573, 'New_Test2025.csv': 1573}

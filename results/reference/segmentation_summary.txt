@@ -1,0 +1,22 @@
+RSUA held-out test set (mean ± SD over images). mask_model_all292 was trained on these images.
+method                                              Dice               IoU    n
+heldout_split_model_reference_box          0.980 ± 0.013     0.960 ± 0.025   44
+heldout_split_model_fixed_box              0.963 ± 0.028     0.930 ± 0.050   44
+mask_model_all292_reference_box            0.984 ± 0.004     0.968 ± 0.007   44
+mask_model_all292_fixed_box                0.980 ± 0.007     0.962 ± 0.014   44
+
+RSUA test set without the 2 images duplicated in train/val
+method                                              Dice               IoU    n
+heldout_split_model_reference_box          0.979 ± 0.013     0.959 ± 0.025   42
+heldout_split_model_fixed_box              0.962 ± 0.028     0.928 ± 0.051   42
+mask_model_all292_reference_box            0.984 ± 0.003     0.968 ± 0.007   42
+mask_model_all292_fixed_box                0.980 ± 0.007     0.962 ± 0.014   42
+
+Montgomery County set, external test, 1024 x 1024
+method                                              Dice               IoU    n
+heldout_split_model_reference_box          0.973 ± 0.018     0.949 ± 0.032  138
+heldout_split_model_fixed_box              0.955 ± 0.057     0.918 ± 0.089  138
+mask_model_all292_reference_box            0.972 ± 0.018     0.946 ± 0.031  138
+mask_model_all292_fixed_box                0.956 ± 0.050     0.920 ± 0.079  138
+
+mask_model_all292, fixed box: 11 of 138 images with Dice < 0.90; more than 5% of the reference lung area below the box in 16 images

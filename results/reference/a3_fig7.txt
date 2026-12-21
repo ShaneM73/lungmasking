@@ -1,0 +1,34 @@
+test images 1573
+Predicted co-occurrence, mean over 5 seeds:
+            Mass  Nodule  Pneumonia  Edema  Fibrosis
+Mass         0.0   173.4       54.2   38.8      46.4
+Nodule     173.4     0.0      113.2   85.6      72.2
+Pneumonia   54.2   113.2        0.0  236.4      76.2
+Edema       38.8    85.6      236.4    0.0       8.8
+Fibrosis    46.4    72.2       76.2    8.8       0.0
+SD over seeds:
+           Mass  Nodule  Pneumonia  Edema  Fibrosis
+Mass       65.0    27.2       34.7   12.4      18.8
+Nodule     27.2    63.8       36.9   59.8      14.7
+Pneumonia  34.7    36.9      113.6   40.3      38.3
+Edema      12.4    59.8       40.3   26.9       9.5
+Fibrosis   18.8    14.7       38.3    9.5      21.3
+mean number predicted positive per label: {'Mass': np.float64(361.0), 'Nodule': np.float64(481.0), 'Pneumonia': np.float64(506.0), 'Edema': np.float64(372.0), 'Fibrosis': np.float64(370.0)}
+true positives per label in test set: {'Mass': np.int64(355), 'Nodule': np.int64(364), 'Pneumonia': np.int64(219), 'Edema': np.int64(304), 'Fibrosis': np.int64(254)}
+True co-occurrence, test set:
+           Mass  Nodule  Pneumonia  Edema  Fibrosis
+Mass          0      81         13     13        15
+Nodule       81       0          7     14        30
+Pneumonia    13       7          0     57         1
+Edema        13      14         57      0         2
+Fibrosis     15      30          1      2         0
+True co-occurrence, curated subset (Figure 4):
+           Mass  Nodule  Pneumonia  Edema  Fibrosis
+Mass          0     560         71    118       117
+Nodule      560       0         70    122       166
+Pneumonia    71      70          0    340        11
+Edema       118     122        340      0         9
+Fibrosis    117     166         11      9         0
+Mantel vs curated subset (Figure 4): rho=0.56, p=0.048
+Mantel vs test-set labels: rho=0.48, p=0.080
+single seeds vs curated subset: 42: rho=0.38 p=0.142, 43: rho=0.75 p=0.016, 44: rho=0.68 p=0.024, 45: rho=0.65 p=0.026, 46: rho=0.49 p=0.065

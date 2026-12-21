@@ -1,0 +1,1573 @@
+Image Index,Patient ID,NIH Finding Labels,Mass,Nodule,Pneumonia,Edema,Fibrosis,No Finding,NIH folder,View Position
+00012376_008.png,00012376,Effusion|Mass|Nodule,1,1,0,0,0,0,images_006,PA
+00022899_035.png,00022899,Mass,1,0,0,0,0,0,images_010,AP
+00017763_004.png,00017763,Effusion|Mass|Pneumothorax,1,0,0,0,0,0,images_008,PA
+00020703_010.png,00020703,Effusion|Infiltration|Mass|Nodule,1,1,0,0,0,0,images_009,AP
+00017133_002.png,00017133,Mass|Nodule,1,1,0,0,0,0,images_008,PA
+00012927_002.png,00012927,Mass,1,0,0,0,0,0,images_006,AP
+00014663_056.png,00014663,Mass,1,0,0,0,0,0,images_007,PA
+00017089_010.png,00017089,Mass|Nodule,1,1,0,0,0,0,images_008,PA
+00017648_003.png,00017648,Atelectasis|Emphysema|Mass,1,0,0,0,0,0,images_008,PA
+00018427_003.png,00018427,Atelectasis|Mass,1,0,0,0,0,0,images_009,PA
+00020429_005.png,00020429,Atelectasis|Consolidation|Effusion|Mass,1,0,0,0,0,0,images_009,AP
+00014663_057.png,00014663,Mass|Nodule,1,1,0,0,0,0,images_007,AP
+00020248_000.png,00020248,Mass,1,0,0,0,0,0,images_009,AP
+00028081_005.png,00028081,Effusion|Mass,1,0,0,0,0,0,images_011,PA
+00010092_043.png,00010092,Mass,1,0,0,0,0,0,images_005,AP
+00014015_015.png,00014015,Consolidation|Infiltration|Mass|Nodule,1,1,0,0,0,0,images_007,PA
+00030111_003.png,00030111,Atelectasis|Effusion|Emphysema|Mass,1,0,0,0,0,0,images_012,AP
+00000744_007.png,00000744,Mass|Pneumothorax,1,0,0,0,0,0,images_001,PA
+00017648_006.png,00017648,Consolidation|Mass,1,0,0,0,0,0,images_008,PA
+00008777_000.png,00008777,Atelectasis|Effusion|Mass,1,0,0,0,0,0,images_004,PA
+00014636_000.png,00014636,Mass,1,0,0,0,0,0,images_007,AP
+00010647_006.png,00010647,Mass,1,0,0,0,0,0,images_005,PA
+00001301_043.png,00001301,Atelectasis|Cardiomegaly|Effusion|Mass,1,0,0,0,0,0,images_001,AP
+00006051_001.png,00006051,Edema|Mass,1,0,0,1,0,0,images_003,AP
+00021381_019.png,00021381,Effusion|Mass,1,0,0,0,0,0,images_010,PA
+00009692_000.png,00009692,Effusion|Infiltration|Mass|Pleural_Thickening,1,0,0,0,0,0,images_005,PA
+00013937_009.png,00013937,Mass,1,0,0,0,0,0,images_007,AP
+00022977_006.png,00022977,Mass|Pleural_Thickening,1,0,0,0,0,0,images_010,AP
+00001637_008.png,00001637,Mass,1,0,0,0,0,0,images_002,PA
+00022837_012.png,00022837,Effusion|Mass,1,0,0,0,0,0,images_010,PA
+00019773_001.png,00019773,Atelectasis|Mass,1,0,0,0,0,0,images_009,AP
+00020602_009.png,00020602,Consolidation|Mass|Pleural_Thickening|Pneumothorax,1,0,0,0,0,0,images_009,AP
+00028582_009.png,00028582,Mass,1,0,0,0,0,0,images_012,PA
+00029196_001.png,00029196,Mass,1,0,0,0,0,0,images_012,PA
+00012622_017.png,00012622,Consolidation|Mass|Pneumothorax,1,0,0,0,0,0,images_006,AP
+00021901_002.png,00021901,Mass,1,0,0,0,0,0,images_010,AP
+00027302_002.png,00027302,Atelectasis|Infiltration|Mass,1,0,0,0,0,0,images_011,AP
+00027937_002.png,00027937,Emphysema|Infiltration|Mass|Nodule|Pleural_Thickening,1,1,0,0,0,0,images_011,PA
+00013620_021.png,00013620,Mass,1,0,0,0,0,0,images_006,PA
+00021313_000.png,00021313,Effusion|Mass,1,0,0,0,0,0,images_010,PA
+00020703_016.png,00020703,Mass,1,0,0,0,0,0,images_009,AP
+00011548_001.png,00011548,Mass,1,0,0,0,0,0,images_005,PA
+00012604_001.png,00012604,Mass,1,0,0,0,0,0,images_006,PA
+00016621_003.png,00016621,Effusion|Mass|Nodule,1,1,0,0,0,0,images_008,PA
+00015167_000.png,00015167,Mass,1,0,0,0,0,0,images_007,PA
+00028416_000.png,00028416,Mass,1,0,0,0,0,0,images_012,PA
+00015793_008.png,00015793,Mass,1,0,0,0,0,0,images_007,AP
+00013791_000.png,00013791,Hernia|Mass,1,0,0,0,0,0,images_007,PA
+00020396_001.png,00020396,Edema|Fibrosis|Infiltration|Mass,1,0,0,1,1,0,images_009,PA
+00006308_005.png,00006308,Mass,1,0,0,0,0,0,images_003,AP
+00007731_003.png,00007731,Mass,1,0,0,0,0,0,images_004,PA
+00017423_004.png,00017423,Mass,1,0,0,0,0,0,images_008,PA
+00006182_000.png,00006182,Mass,1,0,0,0,0,0,images_003,PA
+00017275_008.png,00017275,Infiltration|Mass,1,0,0,0,0,0,images_008,AP
+00022235_009.png,00022235,Mass|Nodule,1,1,0,0,0,0,images_010,PA
+00021381_037.png,00021381,Infiltration|Mass|Nodule|Pleural_Thickening|Pneumothorax,1,1,0,0,0,0,images_010,PA
+00014663_035.png,00014663,Mass|Nodule,1,1,0,0,0,0,images_007,AP
+00008371_001.png,00008371,Mass|Nodule,1,1,0,0,0,0,images_004,PA
+00017753_015.png,00017753,Consolidation|Effusion|Mass,1,0,0,0,0,0,images_008,PA
+00011782_007.png,00011782,Effusion|Mass,1,0,0,0,0,0,images_006,PA
+00023091_011.png,00023091,Effusion|Mass,1,0,0,0,0,0,images_010,PA
+00009640_002.png,00009640,Mass,1,0,0,0,0,0,images_005,PA
+00008371_002.png,00008371,Atelectasis|Effusion|Infiltration|Mass|Nodule,1,1,0,0,0,0,images_004,AP
+00013077_007.png,00013077,Cardiomegaly|Mass,1,0,0,0,0,0,images_006,AP
+00005532_019.png,00005532,Cardiomegaly|Infiltration|Nodule|Mass,1,1,0,0,0,0,images_003,PA
+00025291_000.png,00025291,Infiltration|Mass,1,0,0,0,0,0,images_011,PA
+00020459_005.png,00020459,Atelectasis|Effusion|Mass,1,0,0,0,0,0,images_009,AP
+00023091_006.png,00023091,Mass,1,0,0,0,0,0,images_010,AP
+00004858_021.png,00004858,Mass,1,0,0,0,0,0,images_003,AP
+00018253_020.png,00018253,Mass,1,0,0,0,0,0,images_008,PA
+00028672_000.png,00028672,Effusion|Mass,1,0,0,0,0,0,images_012,PA
+00009702_000.png,00009702,Mass,1,0,0,0,0,0,images_005,PA
+00000744_008.png,00000744,Mass|Pneumothorax,1,0,0,0,0,0,images_001,PA
+00015018_001.png,00015018,Mass,1,0,0,0,0,0,images_007,PA
+00019767_003.png,00019767,Infiltration|Mass,1,0,0,0,0,0,images_009,AP
+00007691_004.png,00007691,Mass,1,0,0,0,0,0,images_004,PA
+00007691_006.png,00007691,Mass,1,0,0,0,0,0,images_004,PA
+00003187_001.png,00003187,Mass,1,0,0,0,0,0,images_002,PA
+00012453_000.png,00012453,Atelectasis|Mass,1,0,0,0,0,0,images_006,PA
+00003400_000.png,00003400,Infiltration|Mass,1,0,0,0,0,0,images_002,PA
+00021201_018.png,00021201,Consolidation|Mass,1,0,0,0,0,0,images_010,AP
+00007416_004.png,00007416,Atelectasis|Effusion|Infiltration|Mass,1,0,0,0,0,0,images_004,AP
+00007322_001.png,00007322,Effusion|Mass,1,0,0,0,0,0,images_004,AP
+00028876_061.png,00028876,Fibrosis|Mass|Nodule,1,1,0,0,1,0,images_012,PA
+00022011_000.png,00022011,Effusion|Mass|Pleural_Thickening,1,0,0,0,0,0,images_010,PA
+00028659_000.png,00028659,Mass|Nodule,1,1,0,0,0,0,images_012,PA
+00010647_003.png,00010647,Effusion|Mass,1,0,0,0,0,0,images_005,PA
+00022899_018.png,00022899,Mass|Pleural_Thickening,1,0,0,0,0,0,images_010,PA
+00016429_035.png,00016429,Atelectasis|Mass|Pneumothorax,1,0,0,0,0,0,images_008,PA
+00003894_006.png,00003894,Mass|Pneumothorax,1,0,0,0,0,0,images_002,PA
+00016503_000.png,00016503,Mass|Nodule,1,1,0,0,0,0,images_008,PA
+00004858_041.png,00004858,Mass,1,0,0,0,0,0,images_003,PA
+00025082_002.png,00025082,Mass,1,0,0,0,0,0,images_011,PA
+00010092_051.png,00010092,Mass|Nodule|Pleural_Thickening,1,1,0,0,0,0,images_005,PA
+00012423_000.png,00012423,Hernia|Mass,1,0,0,0,0,0,images_006,PA
+00018091_021.png,00018091,Mass,1,0,0,0,0,0,images_008,AP
+00012927_010.png,00012927,Mass,1,0,0,0,0,0,images_006,PA
+00018984_001.png,00018984,Atelectasis|Effusion|Infiltration|Mass|Nodule,1,1,0,0,0,0,images_009,PA
+00013499_000.png,00013499,Effusion|Mass|Nodule,1,1,0,0,0,0,images_006,PA
+00013135_000.png,00013135,Mass,1,0,0,0,0,0,images_006,PA
+00028582_006.png,00028582,Emphysema|Mass,1,0,0,0,0,0,images_012,PA
+00010954_000.png,00010954,Effusion|Mass|Nodule,1,1,0,0,0,0,images_005,PA
+00012376_001.png,00012376,Consolidation|Effusion|Mass|Nodule,1,1,0,0,0,0,images_006,PA
+00028582_010.png,00028582,Mass|Pneumothorax,1,0,0,0,0,0,images_012,PA
+00017425_000.png,00017425,Mass,1,0,0,0,0,0,images_008,PA
+00025189_008.png,00025189,Atelectasis|Effusion|Infiltration|Mass|Nodule,1,1,0,0,0,0,images_011,AP
+00006948_024.png,00006948,Effusion|Mass|Pleural_Thickening|Pneumothorax,1,0,0,0,0,0,images_004,PA
+00022837_002.png,00022837,Mass,1,0,0,0,0,0,images_010,PA
+00017645_010.png,00017645,Mass,1,0,0,0,0,0,images_008,PA
+00000744_012.png,00000744,Mass|Pneumothorax,1,0,0,0,0,0,images_001,PA
+00022977_003.png,00022977,Atelectasis|Consolidation|Effusion|Mass,1,0,0,0,0,0,images_010,AP
+00014663_020.png,00014663,Mass,1,0,0,0,0,0,images_007,PA
+00028081_000.png,00028081,Mass,1,0,0,0,0,0,images_011,AP
+00004767_000.png,00004767,Mass,1,0,0,0,0,0,images_003,AP
+00014663_023.png,00014663,Mass,1,0,0,0,0,0,images_007,AP
+00000831_010.png,00000831,Consolidation|Mass|Nodule,1,1,0,0,0,0,images_001,AP
+00003981_001.png,00003981,Mass,1,0,0,0,0,0,images_003,PA
+00021626_009.png,00021626,Infiltration|Mass,1,0,0,0,0,0,images_010,AP
+00025671_000.png,00025671,Mass|Nodule,1,1,0,0,0,0,images_011,PA
+00012891_004.png,00012891,Atelectasis|Emphysema|Mass,1,0,0,0,0,0,images_006,PA
+00006051_002.png,00006051,Effusion|Mass,1,0,0,0,0,0,images_003,PA
+00001951_001.png,00001951,Mass|Pneumothorax,1,0,0,0,0,0,images_002,AP
+00011125_000.png,00011125,Mass,1,0,0,0,0,0,images_005,PA
+00023091_003.png,00023091,Effusion|Mass|Pneumothorax,1,0,0,0,0,0,images_010,PA
+00006948_008.png,00006948,Atelectasis|Effusion|Mass|Nodule,1,1,0,0,0,0,images_004,AP
+00005730_000.png,00005730,Mass,1,0,0,0,0,0,images_003,AP
+00029255_000.png,00029255,Mass|Nodule,1,1,0,0,0,0,images_012,PA
+00028582_005.png,00028582,Atelectasis|Effusion|Mass,1,0,0,0,0,0,images_012,AP
+00010092_046.png,00010092,Infiltration|Mass,1,0,0,0,0,0,images_005,AP
+00007564_001.png,00007564,Mass,1,0,0,0,0,0,images_004,PA
+00012604_005.png,00012604,Effusion|Mass|Pleural_Thickening,1,0,0,0,0,0,images_006,PA
+00013106_000.png,00013106,Infiltration|Mass,1,0,0,0,0,0,images_006,PA
+00003580_003.png,00003580,Mass,1,0,0,0,0,0,images_002,AP
+00014663_040.png,00014663,Mass,1,0,0,0,0,0,images_007,AP
+00002840_001.png,00002840,Mass,1,0,0,0,0,0,images_002,PA
+00014543_000.png,00014543,Atelectasis|Emphysema|Mass,1,0,0,0,0,0,images_007,AP
+00014663_006.png,00014663,Mass,1,0,0,0,0,0,images_007,AP
+00029196_004.png,00029196,Effusion|Mass,1,0,0,0,0,0,images_012,PA
+00000711_007.png,00000711,Mass,1,0,0,0,0,0,images_001,PA
+00022899_024.png,00022899,Consolidation|Effusion|Mass,1,0,0,0,0,0,images_010,PA
+00006323_000.png,00006323,Mass,1,0,0,0,0,0,images_003,AP
+00012141_026.png,00012141,Mass,1,0,0,0,0,0,images_006,PA
+00011454_005.png,00011454,Mass,1,0,0,0,0,0,images_005,PA
+00014663_027.png,00014663,Consolidation|Mass,1,0,0,0,0,0,images_007,PA
+00018251_012.png,00018251,Effusion|Infiltration|Mass,1,0,0,0,0,0,images_008,AP
+00021431_006.png,00021431,Cardiomegaly|Mass,1,0,0,0,0,0,images_010,AP
+00014870_001.png,00014870,Atelectasis|Infiltration|Mass,1,0,0,0,0,0,images_007,PA
+00006948_023.png,00006948,Mass,1,0,0,0,0,0,images_004,PA
+00005388_003.png,00005388,Emphysema|Mass,1,0,0,0,0,0,images_003,AP
+00003470_003.png,00003470,Mass,1,0,0,0,0,0,images_002,PA
+00016607_025.png,00016607,Emphysema|Infiltration|Mass,1,0,0,0,0,0,images_008,AP
+00019223_000.png,00019223,Fibrosis|Mass,1,0,0,0,1,0,images_009,PA
+00002227_005.png,00002227,Edema|Effusion|Infiltration|Mass,1,0,0,1,0,0,images_002,PA
+00015251_000.png,00015251,Mass,1,0,0,0,0,0,images_007,PA
+00015913_001.png,00015913,Mass|Nodule,1,1,0,0,0,0,images_007,PA
+00016429_014.png,00016429,Emphysema|Infiltration|Mass|Pneumothorax,1,0,0,0,0,0,images_008,PA
+00011811_002.png,00011811,Atelectasis|Consolidation|Mass,1,0,0,0,0,0,images_006,AP
+00022837_045.png,00022837,Infiltration|Mass,1,0,0,0,0,0,images_010,PA
+00028995_003.png,00028995,Effusion|Mass,1,0,0,0,0,0,images_012,PA
+00021222_010.png,00021222,Consolidation|Effusion|Mass|Nodule|Pleural_Thickening,1,1,0,0,0,0,images_010,PA
+00018253_090.png,00018253,Effusion|Mass,1,0,0,0,0,0,images_008,AP
+00015793_006.png,00015793,Edema|Infiltration|Mass,1,0,0,1,0,0,images_007,AP
+00019527_001.png,00019527,Consolidation|Mass,1,0,0,0,0,0,images_009,AP
+00018224_008.png,00018224,Atelectasis|Consolidation|Effusion|Mass|Nodule,1,1,0,0,0,0,images_008,AP
+00018874_000.png,00018874,Mass,1,0,0,0,0,0,images_009,PA
+00019629_000.png,00019629,Mass,1,0,0,0,0,0,images_009,PA
+00008429_002.png,00008429,Mass,1,0,0,0,0,0,images_004,AP
+00025303_022.png,00025303,Atelectasis|Effusion|Emphysema|Mass,1,0,0,0,0,0,images_011,AP
+00005895_023.png,00005895,Effusion|Mass|Nodule,1,1,0,0,0,0,images_003,PA
+00012582_001.png,00012582,Effusion|Mass|Pleural_Thickening,1,0,0,0,0,0,images_006,AP
+00004519_007.png,00004519,Mass,1,0,0,0,0,0,images_003,AP
+00006308_003.png,00006308,Mass,1,0,0,0,0,0,images_003,PA
+00006662_000.png,00006662,Mass,1,0,0,0,0,0,images_004,PA
+00030183_005.png,00030183,Mass|Pneumothorax,1,0,0,0,0,0,images_012,PA
+00020821_000.png,00020821,Mass,1,0,0,0,0,0,images_009,AP
+00004858_084.png,00004858,Mass,1,0,0,0,0,0,images_003,AP
+00014357_000.png,00014357,Mass,1,0,0,0,0,0,images_007,PA
+00020499_003.png,00020499,Infiltration|Mass,1,0,0,0,0,0,images_009,AP
+00021201_013.png,00021201,Infiltration|Mass|Pneumothorax,1,0,0,0,0,0,images_010,AP
+00022427_004.png,00022427,Consolidation|Mass,1,0,0,0,0,0,images_010,AP
+00005895_007.png,00005895,Effusion|Mass,1,0,0,0,0,0,images_003,PA
+00012622_028.png,00012622,Mass|Pneumonia,1,0,1,0,0,0,images_006,AP
+00010085_000.png,00010085,Mass,1,0,0,0,0,0,images_005,PA
+00020703_015.png,00020703,Mass,1,0,0,0,0,0,images_009,AP
+00013240_000.png,00013240,Mass,1,0,0,0,0,0,images_006,PA
+00026701_000.png,00026701,Mass,1,0,0,0,0,0,images_011,AP
+00022427_003.png,00022427,Mass|Nodule,1,1,0,0,0,0,images_010,PA
+00017235_004.png,00017235,Mass,1,0,0,0,0,0,images_008,AP
+00010092_044.png,00010092,Mass,1,0,0,0,0,0,images_005,PA
+00014296_003.png,00014296,Mass,1,0,0,0,0,0,images_007,AP
+00010083_000.png,00010083,Mass,1,0,0,0,0,0,images_005,PA
+00018284_019.png,00018284,Mass,1,0,0,0,0,0,images_008,PA
+00016429_008.png,00016429,Mass,1,0,0,0,0,0,images_008,PA
+00007416_002.png,00007416,Mass,1,0,0,0,0,0,images_004,AP
+00018803_000.png,00018803,Effusion|Mass,1,0,0,0,0,0,images_009,PA
+00028876_026.png,00028876,Mass|Pneumothorax,1,0,0,0,0,0,images_012,PA
+00028876_022.png,00028876,Mass|Nodule|Pneumothorax,1,1,0,0,0,0,images_012,AP
+00025150_008.png,00025150,Mass|Nodule,1,1,0,0,0,0,images_011,PA
+00003400_002.png,00003400,Mass|Pneumothorax,1,0,0,0,0,0,images_002,PA
+00021711_001.png,00021711,Cardiomegaly|Mass|Pleural_Thickening,1,0,0,0,0,0,images_010,AP
+00005388_002.png,00005388,Mass,1,0,0,0,0,0,images_003,AP
+00020499_006.png,00020499,Emphysema|Mass,1,0,0,0,0,0,images_009,AP
+00012141_003.png,00012141,Mass,1,0,0,0,0,0,images_006,AP
+00022977_015.png,00022977,Effusion|Infiltration|Mass|Nodule|Pleural_Thickening,1,1,0,0,0,0,images_010,AP
+00018091_005.png,00018091,Consolidation|Mass,1,0,0,0,0,0,images_008,AP
+00008429_003.png,00008429,Mass,1,0,0,0,0,0,images_004,AP
+00022977_002.png,00022977,Mass|Nodule,1,1,0,0,0,0,images_010,PA
+00005952_002.png,00005952,Mass,1,0,0,0,0,0,images_003,AP
+00009972_000.png,00009972,Mass,1,0,0,0,0,0,images_005,PA
+00010458_000.png,00010458,Mass,1,0,0,0,0,0,images_005,PA
+00018518_002.png,00018518,Mass,1,0,0,0,0,0,images_009,AP
+00018284_017.png,00018284,Mass,1,0,0,0,0,0,images_008,PA
+00022837_043.png,00022837,Mass,1,0,0,0,0,0,images_010,PA
+00028876_024.png,00028876,Mass|Pneumothorax,1,0,0,0,0,0,images_012,PA
+00015632_000.png,00015632,Atelectasis|Mass,1,0,0,0,0,0,images_007,PA
+00001119_000.png,00001119,Mass,1,0,0,0,0,0,images_001,PA
+00028582_002.png,00028582,Mass,1,0,0,0,0,0,images_012,PA
+00016550_009.png,00016550,Mass|Nodule,1,1,0,0,0,0,images_008,AP
+00004605_020.png,00004605,Mass,1,0,0,0,0,0,images_003,PA
+00020046_006.png,00020046,Mass|Nodule,1,1,0,0,0,0,images_009,AP
+00017170_000.png,00017170,Mass,1,0,0,0,0,0,images_008,PA
+00017423_006.png,00017423,Mass,1,0,0,0,0,0,images_008,PA
+00018091_002.png,00018091,Infiltration|Mass|Nodule,1,1,0,0,0,0,images_008,AP
+00014443_003.png,00014443,Infiltration|Mass,1,0,0,0,0,0,images_007,PA
+00002111_004.png,00002111,Mass,1,0,0,0,0,0,images_002,PA
+00007120_000.png,00007120,Infiltration|Mass|Nodule,1,1,0,0,0,0,images_004,PA
+00018065_007.png,00018065,Effusion|Emphysema|Mass,1,0,0,0,0,0,images_008,PA
+00012927_000.png,00012927,Atelectasis|Infiltration|Mass|Nodule,1,1,0,0,0,0,images_006,PA
+00020703_007.png,00020703,Effusion|Mass,1,0,0,0,0,0,images_009,PA
+00018896_000.png,00018896,Mass,1,0,0,0,0,0,images_009,PA
+00012582_003.png,00012582,Effusion|Mass|Pleural_Thickening,1,0,0,0,0,0,images_006,AP
+00009008_000.png,00009008,Infiltration|Mass,1,0,0,0,0,0,images_004,PA
+00016340_000.png,00016340,Atelectasis|Consolidation|Mass,1,0,0,0,0,0,images_008,PA
+00006948_025.png,00006948,Effusion|Mass,1,0,0,0,0,0,images_004,PA
+00018627_006.png,00018627,Effusion|Infiltration|Mass|Pleural_Thickening,1,0,0,0,0,0,images_009,PA
+00020602_006.png,00020602,Mass|Pleural_Thickening,1,0,0,0,0,0,images_009,AP
+00017258_023.png,00017258,Infiltration|Mass,1,0,0,0,0,0,images_008,AP
+00028876_007.png,00028876,Mass,1,0,0,0,0,0,images_012,PA
+00001951_019.png,00001951,Mass,1,0,0,0,0,0,images_002,PA
+00020703_005.png,00020703,Edema|Effusion|Mass,1,0,0,1,0,0,images_009,PA
+00000711_006.png,00000711,Mass,1,0,0,0,0,0,images_001,AP
+00005952_001.png,00005952,Mass,1,0,0,0,0,0,images_003,AP
+00010677_002.png,00010677,Mass,1,0,0,0,0,0,images_005,AP
+00009640_003.png,00009640,Edema|Mass,1,0,0,1,0,0,images_005,AP
+00007120_013.png,00007120,Atelectasis|Effusion|Infiltration|Mass|Nodule|Pleural_Thickening,1,1,0,0,0,0,images_004,AP
+00021201_010.png,00021201,Consolidation|Effusion|Infiltration|Mass,1,0,0,0,0,0,images_010,PA
+00022837_006.png,00022837,Effusion|Mass,1,0,0,0,0,0,images_010,PA
+00013543_000.png,00013543,Mass,1,0,0,0,0,0,images_006,PA
+00006142_000.png,00006142,Mass,1,0,0,0,0,0,images_003,PA
+00022837_037.png,00022837,Mass,1,0,0,0,0,0,images_010,PA
+00014015_014.png,00014015,Effusion|Infiltration|Mass|Pleural_Thickening,1,0,0,0,0,0,images_007,PA
+00019608_001.png,00019608,Consolidation|Mass|Pleural_Thickening,1,0,0,0,0,0,images_009,PA
+00010551_000.png,00010551,Mass,1,0,0,0,0,0,images_005,PA
+00022837_046.png,00022837,Infiltration|Mass,1,0,0,0,0,0,images_010,PA
+00025955_000.png,00025955,Infiltration|Mass,1,0,0,0,0,0,images_011,PA
+00001615_001.png,00001615,Mass,1,0,0,0,0,0,images_002,AP
+00013499_004.png,00013499,Mass,1,0,0,0,0,0,images_006,AP
+00009967_004.png,00009967,Mass|Nodule,1,1,0,0,0,0,images_005,PA
+00020972_003.png,00020972,Infiltration|Mass,1,0,0,0,0,0,images_010,PA
+00012582_004.png,00012582,Effusion|Mass|Pleural_Thickening,1,0,0,0,0,0,images_006,AP
+00019767_000.png,00019767,Mass|Nodule,1,1,0,0,0,0,images_009,PA
+00001170_043.png,00001170,Mass|Pleural_Thickening,1,0,0,0,0,0,images_001,PA
+00022837_010.png,00022837,Effusion|Emphysema|Mass,1,0,0,0,0,0,images_010,PA
+00013499_002.png,00013499,Infiltration|Mass|Pneumonia,1,0,1,0,0,0,images_006,AP
+00022977_016.png,00022977,Effusion|Mass,1,0,0,0,0,0,images_010,AP
+00015013_006.png,00015013,Atelectasis|Infiltration|Mass,1,0,0,0,0,0,images_007,AP
+00023156_000.png,00023156,Emphysema|Mass|Nodule,1,1,0,0,0,0,images_010,AP
+00021695_006.png,00021695,Effusion|Mass,1,0,0,0,0,0,images_010,PA
+00007416_000.png,00007416,Mass,1,0,0,0,0,0,images_004,PA
+00017170_001.png,00017170,Mass,1,0,0,0,0,0,images_008,PA
+00001580_000.png,00001580,Edema|Emphysema|Mass|Pneumothorax,1,0,0,1,0,0,images_002,PA
+00020967_005.png,00020967,Mass,1,0,0,0,0,0,images_010,AP
+00022837_020.png,00022837,Mass|Nodule,1,1,0,0,0,0,images_010,PA
+00025303_037.png,00025303,Infiltration|Mass,1,0,0,0,0,0,images_011,PA
+00012891_005.png,00012891,Mass|Nodule,1,1,0,0,0,0,images_006,PA
+00030636_005.png,00030636,Atelectasis|Consolidation|Mass|Pleural_Thickening|Pneumothorax,1,0,0,0,0,0,images_012,AP
+00028304_004.png,00028304,Mass|Nodule|Pleural_Thickening,1,1,0,0,0,0,images_012,PA
+00000744_009.png,00000744,Mass|Pneumothorax,1,0,0,0,0,0,images_001,PA
+00021431_007.png,00021431,Mass|Pneumothorax,1,0,0,0,0,0,images_010,PA
+00011164_006.png,00011164,Effusion|Mass,1,0,0,0,0,0,images_005,AP
+00028081_012.png,00028081,Effusion|Mass,1,0,0,0,0,0,images_011,AP
+00021510_000.png,00021510,Consolidation|Infiltration|Mass,1,0,0,0,0,0,images_010,PA
+00007807_000.png,00007807,Mass,1,0,0,0,0,0,images_004,PA
+00017425_002.png,00017425,Atelectasis|Infiltration|Mass,1,0,0,0,0,0,images_008,PA
+00015495_014.png,00015495,Consolidation|Infiltration|Mass|Nodule,1,1,0,0,0,0,images_007,PA
+00026263_003.png,00026263,Effusion|Mass,1,0,0,0,0,0,images_011,PA
+00014982_000.png,00014982,Edema|Mass,1,0,0,1,0,0,images_007,AP
+00010092_014.png,00010092,Consolidation|Mass,1,0,0,0,0,0,images_005,PA
+00022837_014.png,00022837,Effusion|Mass|Pleural_Thickening|Pneumothorax,1,0,0,0,0,0,images_010,PA
+00003765_001.png,00003765,Mass,1,0,0,0,0,0,images_002,PA
+00011859_003.png,00011859,Atelectasis|Consolidation|Effusion|Mass|Pleural_Thickening,1,0,0,0,0,0,images_006,PA
+00001637_007.png,00001637,Infiltration|Mass,1,0,0,0,0,0,images_002,PA
+00015895_003.png,00015895,Atelectasis|Effusion|Mass,1,0,0,0,0,0,images_007,AP
+00021487_000.png,00021487,Mass,1,0,0,0,0,0,images_010,PA
+00017227_001.png,00017227,Mass,1,0,0,0,0,0,images_008,PA
+00026586_000.png,00026586,Mass,1,0,0,0,0,0,images_011,PA
+00011811_000.png,00011811,Mass|Nodule,1,1,0,0,0,0,images_006,PA
+00026263_005.png,00026263,Mass|Nodule,1,1,0,0,0,0,images_011,PA
+00022837_016.png,00022837,Effusion|Mass|Pneumothorax,1,0,0,0,0,0,images_010,PA
+00018284_000.png,00018284,Mass,1,0,0,0,0,0,images_008,PA
+00019767_016.png,00019767,Effusion|Infiltration|Mass,1,0,0,0,0,0,images_009,PA
+00027937_007.png,00027937,Mass,1,0,0,0,0,0,images_011,PA
+00010496_005.png,00010496,Infiltration|Mass,1,0,0,0,0,0,images_005,AP
+00022837_013.png,00022837,Atelectasis|Edema|Effusion|Mass|Pneumothorax,1,0,0,1,0,0,images_010,PA
+00025303_023.png,00025303,Atelectasis|Edema|Effusion|Emphysema|Infiltration|Mass,1,0,0,1,0,0,images_011,AP
+00022837_025.png,00022837,Mass|Nodule,1,1,0,0,0,0,images_010,PA
+00012048_006.png,00012048,Nodule,0,1,0,0,0,0,images_006,PA
+00001381_010.png,00001381,Infiltration|Nodule,0,1,0,0,0,0,images_002,PA
+00019407_004.png,00019407,Edema|Infiltration|Nodule,0,1,0,1,0,0,images_009,AP
+00008101_000.png,00008101,Infiltration|Nodule,0,1,0,0,0,0,images_004,PA
+00029866_007.png,00029866,Nodule|Pneumothorax,0,1,0,0,0,0,images_012,AP
+00006553_000.png,00006553,Nodule|Pleural_Thickening,0,1,0,0,0,0,images_003,PA
+00004519_004.png,00004519,Nodule,0,1,0,0,0,0,images_003,AP
+00029193_000.png,00029193,Atelectasis|Nodule,0,1,0,0,0,0,images_012,PA
+00022684_004.png,00022684,Effusion|Nodule,0,1,0,0,0,0,images_010,PA
+00000634_004.png,00000634,Nodule,0,1,0,0,0,0,images_001,PA
+00009640_004.png,00009640,Atelectasis|Edema|Infiltration|Nodule,0,1,0,1,0,0,images_005,AP
+00010092_022.png,00010092,Infiltration|Nodule,0,1,0,0,0,0,images_005,PA
+00015902_000.png,00015902,Mass|Nodule,1,1,0,0,0,0,images_007,PA
+00018003_002.png,00018003,Nodule,0,1,0,0,0,0,images_008,PA
+00029156_006.png,00029156,Effusion|Infiltration|Nodule,0,1,0,0,0,0,images_012,AP
+00014663_039.png,00014663,Emphysema|Infiltration|Nodule|Pneumothorax,0,1,0,0,0,0,images_007,AP
+00017645_007.png,00017645,Nodule,0,1,0,0,0,0,images_008,PA
+00017646_001.png,00017646,Nodule,0,1,0,0,0,0,images_008,AP
+00003599_004.png,00003599,Consolidation|Nodule,0,1,0,0,0,0,images_002,AP
+00001461_002.png,00001461,Infiltration|Nodule,0,1,0,0,0,0,images_002,AP
+00016244_004.png,00016244,Nodule,0,1,0,0,0,0,images_008,PA
+00018610_005.png,00018610,Atelectasis|Effusion|Infiltration|Mass|Nodule,1,1,0,0,0,0,images_009,PA
+00012408_001.png,00012408,Mass|Nodule,1,1,0,0,0,0,images_006,PA
+00011548_011.png,00011548,Mass|Nodule|Pleural_Thickening,1,1,0,0,0,0,images_005,PA
+00017893_000.png,00017893,Atelectasis|Effusion|Nodule,0,1,0,0,0,0,images_008,PA
+00016191_027.png,00016191,Effusion|Nodule,0,1,0,0,0,0,images_008,PA
+00021381_001.png,00021381,Atelectasis|Emphysema|Nodule|Pleural_Thickening,0,1,0,0,0,0,images_010,PA
+00011764_005.png,00011764,Nodule,0,1,0,0,0,0,images_006,PA
+00018224_005.png,00018224,Effusion|Infiltration|Nodule,0,1,0,0,0,0,images_008,PA
+00020539_001.png,00020539,Nodule,0,1,0,0,0,0,images_009,PA
+00020703_011.png,00020703,Effusion|Infiltration|Nodule,0,1,0,0,0,0,images_009,AP
+00024634_001.png,00024634,Nodule,0,1,0,0,0,0,images_010,PA
+00030703_000.png,00030703,Nodule,0,1,0,0,0,0,images_012,PA
+00022977_009.png,00022977,Effusion|Infiltration|Mass|Nodule|Pleural_Thickening,1,1,0,0,0,0,images_010,AP
+00012345_000.png,00012345,Nodule,0,1,0,0,0,0,images_006,PA
+00020703_024.png,00020703,Effusion|Infiltration|Mass|Nodule,1,1,0,0,0,0,images_009,PA
+00018171_000.png,00018171,Nodule,0,1,0,0,0,0,images_008,PA
+00007061_000.png,00007061,Nodule|Pleural_Thickening,0,1,0,0,0,0,images_004,PA
+00014356_007.png,00014356,Nodule,0,1,0,0,0,0,images_007,PA
+00028876_062.png,00028876,Mass|Nodule,1,1,0,0,0,0,images_012,PA
+00017786_001.png,00017786,Nodule,0,1,0,0,0,0,images_008,PA
+00021070_000.png,00021070,Consolidation|Nodule,0,1,0,0,0,0,images_010,PA
+00005683_000.png,00005683,Nodule,0,1,0,0,0,0,images_003,AP
+00021901_000.png,00021901,Nodule,0,1,0,0,0,0,images_010,PA
+00004519_003.png,00004519,Nodule,0,1,0,0,0,0,images_003,PA
+00028463_001.png,00028463,Nodule,0,1,0,0,0,0,images_012,AP
+00018427_004.png,00018427,Atelectasis|Effusion|Mass|Nodule,1,1,0,0,0,0,images_009,AP
+00020179_000.png,00020179,Atelectasis|Nodule,0,1,0,0,0,0,images_009,PA
+00012891_009.png,00012891,Nodule,0,1,0,0,0,0,images_006,PA
+00016440_000.png,00016440,Nodule|Pneumothorax,0,1,0,0,0,0,images_008,PA
+00011782_001.png,00011782,Nodule,0,1,0,0,0,0,images_006,AP
+00022432_000.png,00022432,Nodule,0,1,0,0,0,0,images_010,PA
+00030206_007.png,00030206,Nodule,0,1,0,0,0,0,images_012,AP
+00000537_000.png,00000537,Nodule,0,1,0,0,0,0,images_001,PA
+00013237_000.png,00013237,Effusion|Nodule,0,1,0,0,0,0,images_006,PA
+00015074_000.png,00015074,Nodule,0,1,0,0,0,0,images_007,PA
+00030715_000.png,00030715,Consolidation|Nodule,0,1,0,0,0,0,images_012,PA
+00020895_000.png,00020895,Infiltration|Nodule|Pleural_Thickening,0,1,0,0,0,0,images_009,PA
+00028509_037.png,00028509,Consolidation|Infiltration|Nodule,0,1,0,0,0,0,images_012,AP
+00016404_007.png,00016404,Nodule,0,1,0,0,0,0,images_008,AP
+00007793_003.png,00007793,Effusion|Mass|Nodule,1,1,0,0,0,0,images_004,AP
+00001673_001.png,00001673,Nodule,0,1,0,0,0,0,images_002,PA
+00012450_000.png,00012450,Nodule,0,1,0,0,0,0,images_006,PA
+00028923_001.png,00028923,Nodule,0,1,0,0,0,0,images_012,PA
+00022977_012.png,00022977,Effusion|Infiltration|Mass|Nodule|Pleural_Thickening,1,1,0,0,0,0,images_010,AP
+00017431_000.png,00017431,Consolidation|Effusion|Nodule,0,1,0,0,0,0,images_008,PA
+00016403_001.png,00016403,Nodule,0,1,0,0,0,0,images_008,PA
+00027726_001.png,00027726,Atelectasis|Nodule,0,1,0,0,0,0,images_011,PA
+00029670_002.png,00029670,Consolidation|Infiltration|Nodule,0,1,0,0,0,0,images_012,AP
+00029757_000.png,00029757,Infiltration|Nodule,0,1,0,0,0,0,images_012,PA
+00010092_039.png,00010092,Fibrosis|Nodule|Pleural_Thickening,0,1,0,0,1,0,images_005,PA
+00021695_007.png,00021695,Infiltration|Mass|Nodule|Pleural_Thickening,1,1,0,0,0,0,images_010,PA
+00013655_006.png,00013655,Nodule,0,1,0,0,0,0,images_006,PA
+00007337_000.png,00007337,Infiltration|Nodule,0,1,0,0,0,0,images_004,PA
+00014663_055.png,00014663,Atelectasis|Nodule,0,1,0,0,0,0,images_007,PA
+00026473_000.png,00026473,Mass|Nodule,1,1,0,0,0,0,images_011,PA
+00014663_036.png,00014663,Consolidation|Nodule,0,1,0,0,0,0,images_007,AP
+00027937_004.png,00027937,Effusion|Mass|Nodule|Pneumothorax,1,1,0,0,0,0,images_011,PA
+00011782_005.png,00011782,Effusion|Infiltration|Mass|Nodule,1,1,0,0,0,0,images_006,AP
+00017902_000.png,00017902,Nodule,0,1,0,0,0,0,images_008,PA
+00002544_003.png,00002544,Nodule,0,1,0,0,0,0,images_002,PA
+00026398_000.png,00026398,Pleural_Thickening|Nodule,0,1,0,0,0,0,images_011,PA
+00010098_000.png,00010098,Infiltration|Nodule,0,1,0,0,0,0,images_005,PA
+00016509_002.png,00016509,Nodule,0,1,0,0,0,0,images_008,PA
+00021398_001.png,00021398,Effusion|Nodule,0,1,0,0,0,0,images_010,PA
+00029015_000.png,00029015,Effusion|Nodule,0,1,0,0,0,0,images_012,PA
+00000105_005.png,00000105,Nodule,0,1,0,0,0,0,images_001,PA
+00018028_000.png,00018028,Nodule,0,1,0,0,0,0,images_008,PA
+00020702_001.png,00020702,Nodule,0,1,0,0,0,0,images_009,PA
+00018918_000.png,00018918,Nodule,0,1,0,0,0,0,images_009,PA
+00017375_001.png,00017375,Atelectasis|Nodule,0,1,0,0,0,0,images_008,PA
+00014556_001.png,00014556,Fibrosis|Nodule|Pleural_Thickening,0,1,0,0,1,0,images_007,PA
+00018251_015.png,00018251,Infiltration|Nodule,0,1,0,0,0,0,images_008,PA
+00015243_000.png,00015243,Nodule,0,1,0,0,0,0,images_007,AP
+00020437_006.png,00020437,Effusion|Nodule|Pleural_Thickening|Pneumothorax,0,1,0,0,0,0,images_009,PA
+00009397_009.png,00009397,Nodule,0,1,0,0,0,0,images_005,AP
+00025662_001.png,00025662,Atelectasis|Nodule,0,1,0,0,0,0,images_011,AP
+00018680_008.png,00018680,Nodule,0,1,0,0,0,0,images_009,PA
+00017089_007.png,00017089,Nodule,0,1,0,0,0,0,images_008,PA
+00016191_016.png,00016191,Consolidation|Effusion|Infiltration|Nodule,0,1,0,0,0,0,images_008,PA
+00001627_000.png,00001627,Nodule,0,1,0,0,0,0,images_002,PA
+00015793_002.png,00015793,Infiltration|Nodule,0,1,0,0,0,0,images_007,PA
+00027595_000.png,00027595,Infiltration|Nodule,0,1,0,0,0,0,images_011,PA
+00012048_000.png,00012048,Mass|Nodule,1,1,0,0,0,0,images_006,PA
+00019527_003.png,00019527,Infiltration|Nodule,0,1,0,0,0,0,images_009,AP
+00006323_002.png,00006323,Nodule,0,1,0,0,0,0,images_003,AP
+00022977_017.png,00022977,Effusion|Nodule|Pleural_Thickening,0,1,0,0,0,0,images_010,PA
+00023310_000.png,00023310,Nodule,0,1,0,0,0,0,images_010,PA
+00018307_001.png,00018307,Mass|Nodule,1,1,0,0,0,0,images_008,PA
+00022977_014.png,00022977,Effusion|Infiltration|Nodule,0,1,0,0,0,0,images_010,AP
+00022374_002.png,00022374,Emphysema|Nodule,0,1,0,0,0,0,images_010,AP
+00008027_003.png,00008027,Nodule,0,1,0,0,0,0,images_004,PA
+00019882_000.png,00019882,Nodule,0,1,0,0,0,0,images_009,AP
+00000093_000.png,00000093,Nodule,0,1,0,0,0,0,images_001,PA
+00009860_000.png,00009860,Nodule,0,1,0,0,0,0,images_005,PA
+00022374_000.png,00022374,Infiltration|Nodule,0,1,0,0,0,0,images_010,PA
+00016369_000.png,00016369,Nodule,0,1,0,0,0,0,images_008,PA
+00018091_001.png,00018091,Fibrosis|Mass|Nodule,1,1,0,0,1,0,images_008,PA
+00016134_014.png,00016134,Effusion|Nodule,0,1,0,0,0,0,images_008,PA
+00012701_005.png,00012701,Nodule,0,1,0,0,0,0,images_006,PA
+00019707_012.png,00019707,Atelectasis|Effusion|Infiltration|Nodule,0,1,0,0,0,0,images_009,AP
+00028876_060.png,00028876,Mass|Nodule,1,1,0,0,0,0,images_012,PA
+00012562_006.png,00012562,Atelectasis|Effusion|Nodule,0,1,0,0,0,0,images_006,AP
+00000275_000.png,00000275,Nodule,0,1,0,0,0,0,images_001,PA
+00014663_002.png,00014663,Nodule,0,1,0,0,0,0,images_007,AP
+00015843_000.png,00015843,Mass|Nodule,1,1,0,0,0,0,images_007,PA
+00009690_001.png,00009690,Nodule,0,1,0,0,0,0,images_005,AP
+00016325_002.png,00016325,Atelectasis|Nodule|Pleural_Thickening,0,1,0,0,0,0,images_008,PA
+00023168_001.png,00023168,Nodule,0,1,0,0,0,0,images_010,PA
+00020703_014.png,00020703,Mass|Nodule|Pleural_Thickening,1,1,0,0,0,0,images_009,AP
+00010458_003.png,00010458,Nodule,0,1,0,0,0,0,images_005,AP
+00017464_011.png,00017464,Nodule,0,1,0,0,0,0,images_008,AP
+00022374_004.png,00022374,Atelectasis|Mass|Nodule,1,1,0,0,0,0,images_010,PA
+00002832_000.png,00002832,Nodule|Pleural_Thickening,0,1,0,0,0,0,images_002,PA
+00016901_000.png,00016901,Nodule,0,1,0,0,0,0,images_008,AP
+00014015_002.png,00014015,Atelectasis|Infiltration|Nodule,0,1,0,0,0,0,images_007,PA
+00014663_013.png,00014663,Atelectasis|Infiltration|Nodule,0,1,0,0,0,0,images_007,PA
+00014870_003.png,00014870,Effusion|Nodule|Pleural_Thickening,0,1,0,0,0,0,images_007,PA
+00022837_027.png,00022837,Effusion|Nodule,0,1,0,0,0,0,images_010,PA
+00009168_002.png,00009168,Nodule,0,1,0,0,0,0,images_004,AP
+00027726_009.png,00027726,Edema|Nodule,0,1,0,1,0,0,images_011,AP
+00003450_000.png,00003450,Nodule|Pleural_Thickening,0,1,0,0,0,0,images_002,AP
+00012947_005.png,00012947,Nodule,0,1,0,0,0,0,images_006,PA
+00003519_003.png,00003519,Nodule,0,1,0,0,0,0,images_002,PA
+00000467_005.png,00000467,Nodule,0,1,0,0,0,0,images_001,AP
+00014663_032.png,00014663,Atelectasis|Nodule,0,1,0,0,0,0,images_007,AP
+00005895_006.png,00005895,Nodule,0,1,0,0,0,0,images_003,PA
+00025878_000.png,00025878,Nodule,0,1,0,0,0,0,images_011,PA
+00018984_000.png,00018984,Atelectasis|Infiltration|Mass|Nodule,1,1,0,0,0,0,images_009,PA
+00008892_009.png,00008892,Mass|Nodule,1,1,0,0,0,0,images_004,AP
+00012891_003.png,00012891,Nodule,0,1,0,0,0,0,images_006,PA
+00021398_000.png,00021398,Effusion|Nodule,0,1,0,0,0,0,images_010,PA
+00007034_036.png,00007034,Effusion|Infiltration|Nodule|Pleural_Thickening,0,1,0,0,0,0,images_004,AP
+00012993_021.png,00012993,Effusion|Nodule,0,1,0,0,0,0,images_006,AP
+00030079_070.png,00030079,Effusion|Infiltration|Nodule,0,1,0,0,0,0,images_012,AP
+00007061_007.png,00007061,Nodule,0,1,0,0,0,0,images_004,AP
+00019308_008.png,00019308,Edema|Effusion|Infiltration|Nodule,0,1,0,1,0,0,images_009,AP
+00017657_000.png,00017657,Effusion|Nodule,0,1,0,0,0,0,images_008,PA
+00000766_027.png,00000766,Effusion|Nodule|Pleural_Thickening,0,1,0,0,0,0,images_001,AP
+00025662_000.png,00025662,Nodule,0,1,0,0,0,0,images_011,PA
+00014663_018.png,00014663,Nodule,0,1,0,0,0,0,images_007,PA
+00016404_005.png,00016404,Nodule,0,1,0,0,0,0,images_008,AP
+00016550_018.png,00016550,Nodule,0,1,0,0,0,0,images_008,PA
+00026469_005.png,00026469,Atelectasis|Nodule,0,1,0,0,0,0,images_011,PA
+00019964_001.png,00019964,Fibrosis|Nodule|Pleural_Thickening,0,1,0,0,1,0,images_009,PA
+00004170_004.png,00004170,Nodule,0,1,0,0,0,0,images_003,PA
+00019707_007.png,00019707,Effusion|Nodule,0,1,0,0,0,0,images_009,AP
+00008892_003.png,00008892,Infiltration|Nodule|Pneumothorax,0,1,0,0,0,0,images_004,PA
+00010496_018.png,00010496,Nodule,0,1,0,0,0,0,images_005,AP
+00025150_000.png,00025150,Nodule,0,1,0,0,0,0,images_011,PA
+00015115_004.png,00015115,Nodule,0,1,0,0,0,0,images_007,AP
+00012048_005.png,00012048,Nodule,0,1,0,0,0,0,images_006,PA
+00000711_009.png,00000711,Atelectasis|Nodule,0,1,0,0,0,0,images_001,AP
+00004519_013.png,00004519,Nodule,0,1,0,0,0,0,images_003,AP
+00012048_001.png,00012048,Mass|Nodule,1,1,0,0,0,0,images_006,PA
+00005493_010.png,00005493,Nodule,0,1,0,0,0,0,images_003,AP
+00017425_009.png,00017425,Cardiomegaly|Effusion|Nodule,0,1,0,0,0,0,images_008,AP
+00012376_012.png,00012376,Nodule|Pleural_Thickening,0,1,0,0,0,0,images_006,PA
+00029756_000.png,00029756,Effusion|Nodule,0,1,0,0,0,0,images_012,PA
+00005774_000.png,00005774,Cardiomegaly|Nodule,0,1,0,0,0,0,images_003,PA
+00005388_000.png,00005388,Nodule,0,1,0,0,0,0,images_003,AP
+00013259_003.png,00013259,Infiltration|Nodule,0,1,0,0,0,0,images_006,PA
+00004519_006.png,00004519,Infiltration|Nodule,0,1,0,0,0,0,images_003,PA
+00007416_003.png,00007416,Nodule,0,1,0,0,0,0,images_004,PA
+00016789_015.png,00016789,Nodule|Pleural_Thickening,0,1,0,0,0,0,images_008,AP
+00025680_009.png,00025680,Nodule,0,1,0,0,0,0,images_011,PA
+00001685_000.png,00001685,Edema|Nodule|Pneumothorax,0,1,0,1,0,0,images_002,AP
+00006497_001.png,00006497,Nodule,0,1,0,0,0,0,images_003,PA
+00018806_004.png,00018806,Infiltration|Nodule|Pleural_Thickening,0,1,0,0,0,0,images_009,PA
+00015056_004.png,00015056,Nodule|Pleural_Thickening,0,1,0,0,0,0,images_007,PA
+00000711_008.png,00000711,Nodule,0,1,0,0,0,0,images_001,PA
+00025848_000.png,00025848,Effusion|Mass|Nodule,1,1,0,0,0,0,images_011,PA
+00009397_010.png,00009397,Nodule,0,1,0,0,0,0,images_005,AP
+00002868_000.png,00002868,Atelectasis|Nodule,0,1,0,0,0,0,images_002,PA
+00009764_006.png,00009764,Mass|Nodule,1,1,0,0,0,0,images_005,AP
+00019176_059.png,00019176,Nodule,0,1,0,0,0,0,images_009,AP
+00007317_018.png,00007317,Atelectasis|Consolidation|Effusion|Fibrosis|Nodule,0,1,0,0,1,0,images_004,PA
+00013935_003.png,00013935,Nodule,0,1,0,0,0,0,images_007,PA
+00006905_001.png,00006905,Nodule,0,1,0,0,0,0,images_004,PA
+00000711_010.png,00000711,Nodule,0,1,0,0,0,0,images_001,AP
+00016353_000.png,00016353,Infiltration|Nodule|Pneumothorax,0,1,0,0,0,0,images_008,PA
+00012486_001.png,00012486,Nodule,0,1,0,0,0,0,images_006,PA
+00018237_024.png,00018237,Nodule,0,1,0,0,0,0,images_008,AP
+00027726_044.png,00027726,Atelectasis|Nodule|Pneumothorax,0,1,0,0,0,0,images_011,AP
+00025237_000.png,00025237,Infiltration|Nodule,0,1,0,0,0,0,images_011,PA
+00012891_010.png,00012891,Infiltration|Nodule,0,1,0,0,0,0,images_006,PA
+00012891_002.png,00012891,Emphysema|Nodule,0,1,0,0,0,0,images_006,AP
+00014663_051.png,00014663,Atelectasis|Effusion|Nodule,0,1,0,0,0,0,images_007,AP
+00017637_005.png,00017637,Consolidation|Nodule,0,1,0,0,0,0,images_008,PA
+00014948_001.png,00014948,Nodule,0,1,0,0,0,0,images_007,PA
+00028923_002.png,00028923,Nodule,0,1,0,0,0,0,images_012,PA
+00006142_002.png,00006142,Atelectasis|Infiltration|Mass|Nodule,1,1,0,0,0,0,images_003,AP
+00004652_006.png,00004652,Atelectasis|Infiltration|Nodule,0,1,0,0,0,0,images_003,AP
+00028436_002.png,00028436,Infiltration|Nodule,0,1,0,0,0,0,images_012,AP
+00004443_000.png,00004443,Infiltration|Nodule,0,1,0,0,0,0,images_003,PA
+00019176_057.png,00019176,Cardiomegaly|Effusion|Infiltration|Nodule,0,1,0,0,0,0,images_009,AP
+00030376_000.png,00030376,Nodule,0,1,0,0,0,0,images_012,PA
+00002943_001.png,00002943,Nodule,0,1,0,0,0,0,images_002,PA
+00022374_005.png,00022374,Atelectasis|Nodule,0,1,0,0,0,0,images_010,PA
+00015843_003.png,00015843,Consolidation|Nodule,0,1,0,0,0,0,images_007,AP
+00007501_004.png,00007501,Effusion|Infiltration|Nodule,0,1,0,0,0,0,images_004,PA
+00021494_007.png,00021494,Nodule,0,1,0,0,0,0,images_010,PA
+00023211_014.png,00023211,Nodule,0,1,0,0,0,0,images_010,AP
+00014663_017.png,00014663,Nodule,0,1,0,0,0,0,images_007,PA
+00017645_011.png,00017645,Atelectasis|Infiltration|Mass|Nodule,1,1,0,0,0,0,images_008,PA
+00016404_010.png,00016404,Nodule,0,1,0,0,0,0,images_008,AP
+00012891_000.png,00012891,Mass|Nodule,1,1,0,0,0,0,images_006,PA
+00020488_003.png,00020488,Infiltration|Nodule,0,1,0,0,0,0,images_009,AP
+00028195_003.png,00028195,Nodule,0,1,0,0,0,0,images_012,PA
+00020865_000.png,00020865,Atelectasis|Cardiomegaly|Effusion|Nodule|Pleural_Thickening,0,1,0,0,0,0,images_009,PA
+00020617_000.png,00020617,Nodule,0,1,0,0,0,0,images_009,PA
+00015506_002.png,00015506,Nodule,0,1,0,0,0,0,images_007,AP
+00009693_003.png,00009693,Infiltration|Nodule,0,1,0,0,0,0,images_005,PA
+00011782_003.png,00011782,Nodule,0,1,0,0,0,0,images_006,PA
+00020046_004.png,00020046,Nodule,0,1,0,0,0,0,images_009,AP
+00012376_018.png,00012376,Consolidation|Mass|Nodule,1,1,0,0,0,0,images_006,PA
+00014635_003.png,00014635,Effusion|Infiltration|Nodule,0,1,0,0,0,0,images_007,PA
+00015503_000.png,00015503,Infiltration|Nodule,0,1,0,0,0,0,images_007,PA
+00010092_003.png,00010092,Atelectasis|Nodule|Pneumonia,0,1,1,0,0,0,images_005,PA
+00020396_002.png,00020396,Nodule,0,1,0,0,0,0,images_009,PA
+00005091_002.png,00005091,Nodule,0,1,0,0,0,0,images_003,PA
+00009397_014.png,00009397,Infiltration|Nodule,0,1,0,0,0,0,images_005,AP
+00014129_005.png,00014129,Nodule,0,1,0,0,0,0,images_007,AP
+00009553_004.png,00009553,Atelectasis|Infiltration|Nodule,0,1,0,0,0,0,images_005,PA
+00010887_021.png,00010887,Nodule,0,1,0,0,0,0,images_005,AP
+00001685_001.png,00001685,Nodule|Pneumothorax,0,1,0,0,0,0,images_002,AP
+00017807_003.png,00017807,Nodule,0,1,0,0,0,0,images_008,PA
+00002868_001.png,00002868,Atelectasis|Infiltration|Nodule|Pneumothorax,0,1,0,0,0,0,images_002,AP
+00006182_005.png,00006182,Atelectasis|Nodule,0,1,0,0,0,0,images_003,AP
+00008892_004.png,00008892,Infiltration|Nodule|Pneumothorax,0,1,0,0,0,0,images_004,PA
+00001456_000.png,00001456,Infiltration|Nodule,0,1,0,0,0,0,images_002,PA
+00019678_000.png,00019678,Nodule,0,1,0,0,0,0,images_009,PA
+00015793_003.png,00015793,Infiltration|Nodule,0,1,0,0,0,0,images_007,PA
+00025707_013.png,00025707,Effusion|Nodule,0,1,0,0,0,0,images_011,PA
+00016550_013.png,00016550,Mass|Nodule,1,1,0,0,0,0,images_008,AP
+00018091_023.png,00018091,Atelectasis|Consolidation|Effusion|Mass|Nodule,1,1,0,0,0,0,images_008,AP
+00013872_001.png,00013872,Infiltration|Nodule,0,1,0,0,0,0,images_007,PA
+00011548_013.png,00011548,Nodule|Pleural_Thickening,0,1,0,0,0,0,images_005,PA
+00004754_000.png,00004754,Nodule,0,1,0,0,0,0,images_003,PA
+00017089_006.png,00017089,Nodule,0,1,0,0,0,0,images_008,PA
+00029866_008.png,00029866,Effusion|Infiltration|Mass|Nodule,1,1,0,0,0,0,images_012,AP
+00020437_010.png,00020437,Atelectasis|Infiltration|Nodule|Pneumothorax,0,1,0,0,0,0,images_009,PA
+00013937_003.png,00013937,Infiltration|Nodule,0,1,0,0,0,0,images_007,PA
+00025150_004.png,00025150,Nodule|Pleural_Thickening,0,1,0,0,0,0,images_011,AP
+00018343_000.png,00018343,Infiltration|Nodule,0,1,0,0,0,0,images_008,PA
+00018033_001.png,00018033,Nodule,0,1,0,0,0,0,images_008,AP
+00008081_010.png,00008081,Atelectasis|Nodule,0,1,0,0,0,0,images_004,AP
+00000261_006.png,00000261,Consolidation|Infiltration|Nodule,0,1,0,0,0,0,images_001,PA
+00011548_000.png,00011548,Nodule,0,1,0,0,0,0,images_005,PA
+00021289_000.png,00021289,Consolidation|Mass|Nodule|Pneumonia,1,1,1,0,0,0,images_010,AP
+00015167_003.png,00015167,Nodule,0,1,0,0,0,0,images_007,PA
+00007808_000.png,00007808,Effusion|Nodule,0,1,0,0,0,0,images_004,PA
+00002111_002.png,00002111,Atelectasis|Nodule,0,1,0,0,0,0,images_002,AP
+00014663_030.png,00014663,Atelectasis|Nodule,0,1,0,0,0,0,images_007,AP
+00022427_007.png,00022427,Effusion|Mass|Nodule,1,1,0,0,0,0,images_010,PA
+00010790_001.png,00010790,Nodule|Pneumothorax,0,1,0,0,0,0,images_005,AP
+00003868_002.png,00003868,Nodule,0,1,0,0,0,0,images_002,PA
+00019177_000.png,00019177,Infiltration|Nodule,0,1,0,0,0,0,images_009,AP
+00029756_001.png,00029756,Nodule,0,1,0,0,0,0,images_012,PA
+00029866_006.png,00029866,Atelectasis|Nodule,0,1,0,0,0,0,images_012,AP
+00011548_004.png,00011548,Nodule,0,1,0,0,0,0,images_005,PA
+00025812_004.png,00025812,Nodule,0,1,0,0,0,0,images_011,PA
+00013073_003.png,00013073,Nodule,0,1,0,0,0,0,images_006,AP
+00001200_016.png,00001200,Infiltration|Nodule,0,1,0,0,0,0,images_001,AP
+00007034_038.png,00007034,Nodule|Pleural_Thickening,0,1,0,0,0,0,images_004,AP
+00000608_000.png,00000608,Atelectasis|Nodule|Pleural_Thickening,0,1,0,0,0,0,images_001,PA
+00014663_050.png,00014663,Nodule|Pneumothorax,0,1,0,0,0,0,images_007,AP
+00010530_028.png,00010530,Edema|Infiltration|Pneumonia,0,0,1,1,0,0,images_005,PA
+00012012_007.png,00012012,Effusion|Pneumonia|Pneumothorax,0,0,1,0,0,0,images_006,PA
+00003950_002.png,00003950,Pneumonia,0,0,1,0,0,0,images_003,PA
+00016607_041.png,00016607,Infiltration|Pneumonia,0,0,1,0,0,0,images_008,AP
+00014616_011.png,00014616,Pneumonia,0,0,1,0,0,0,images_007,AP
+00027213_060.png,00027213,Edema|Infiltration|Pneumonia|Pneumothorax,0,0,1,1,0,0,images_011,AP
+00021338_000.png,00021338,Atelectasis|Infiltration|Pleural_Thickening|Pneumonia,0,0,1,0,0,0,images_010,PA
+00001054_002.png,00001054,Atelectasis|Pneumonia,0,0,1,0,0,0,images_001,PA
+00014706_013.png,00014706,Cardiomegaly|Effusion|Infiltration|Pneumonia,0,0,1,0,0,0,images_007,PA
+00013211_000.png,00013211,Consolidation|Pneumonia,0,0,1,0,0,0,images_006,AP
+00017753_027.png,00017753,Consolidation|Pneumonia,0,0,1,0,0,0,images_008,AP
+00005653_003.png,00005653,Atelectasis|Effusion|Infiltration|Pneumonia,0,0,1,0,0,0,images_003,PA
+00019176_076.png,00019176,Pneumonia,0,0,1,0,0,0,images_009,AP
+00005288_014.png,00005288,Edema|Mass|Pneumonia,1,0,1,1,0,0,images_003,AP
+00006869_000.png,00006869,Atelectasis|Cardiomegaly|Pneumonia,0,0,1,0,0,0,images_004,PA
+00021572_017.png,00021572,Pneumonia,0,0,1,0,0,0,images_010,AP
+00012782_002.png,00012782,Infiltration|Pneumonia,0,0,1,0,0,0,images_006,PA
+00016607_033.png,00016607,Mass|Pneumonia,1,0,1,0,0,0,images_008,AP
+00010248_000.png,00010248,Atelectasis|Pneumonia,0,0,1,0,0,0,images_005,PA
+00002118_009.png,00002118,Pneumonia,0,0,1,0,0,0,images_002,PA
+00008489_024.png,00008489,Effusion|Infiltration|Pneumonia,0,0,1,0,0,0,images_004,AP
+00016554_003.png,00016554,Cardiomegaly|Pneumonia,0,0,1,0,0,0,images_008,AP
+00000766_006.png,00000766,Edema|Effusion|Nodule|Pneumonia,0,1,1,1,0,0,images_001,AP
+00010092_037.png,00010092,Effusion|Infiltration|Pneumonia,0,0,1,0,0,0,images_005,PA
+00029889_000.png,00029889,Pneumonia,0,0,1,0,0,0,images_012,PA
+00008958_001.png,00008958,Infiltration|Pneumonia,0,0,1,0,0,0,images_004,PA
+00021222_021.png,00021222,Edema|Mass|Pneumonia,1,0,1,1,0,0,images_010,AP
+00018610_029.png,00018610,Atelectasis|Effusion|Pneumonia|Pneumothorax,0,0,1,0,0,0,images_009,PA
+00019996_001.png,00019996,Atelectasis|Infiltration|Pneumonia,0,0,1,0,0,0,images_009,AP
+00007034_070.png,00007034,Infiltration|Pneumonia,0,0,1,0,0,0,images_004,AP
+00026883_001.png,00026883,Pneumonia,0,0,1,0,0,0,images_011,AP
+00008006_000.png,00008006,Cardiomegaly|Pneumonia,0,0,1,0,0,0,images_004,PA
+00019176_067.png,00019176,Edema|Infiltration|Pneumonia,0,0,1,1,0,0,images_009,AP
+00022949_001.png,00022949,Effusion|Infiltration|Pneumonia,0,0,1,0,0,0,images_010,PA
+00018393_000.png,00018393,Mass|Infiltration|Pneumonia,1,0,1,0,0,0,images_009,PA
+00021201_037.png,00021201,Pneumonia,0,0,1,0,0,0,images_010,AP
+00021070_001.png,00021070,Edema|Nodule|Pneumonia,0,1,1,1,0,0,images_010,AP
+00019863_008.png,00019863,Infiltration|Pneumonia|Pneumothorax,0,0,1,0,0,0,images_009,PA
+00005712_030.png,00005712,Infiltration|Pneumonia,0,0,1,0,0,0,images_003,AP
+00015734_000.png,00015734,Pneumonia,0,0,1,0,0,0,images_007,PA
+00030079_022.png,00030079,Infiltration|Pneumonia,0,0,1,0,0,0,images_012,AP
+00019994_003.png,00019994,Atelectasis|Infiltration|Pneumonia,0,0,1,0,0,0,images_009,PA
+00013591_005.png,00013591,Effusion|Pneumonia,0,0,1,0,0,0,images_006,PA
+00027775_005.png,00027775,Infiltration|Pneumonia,0,0,1,0,0,0,images_011,PA
+00030570_001.png,00030570,Edema|Infiltration|Pneumonia,0,0,1,1,0,0,images_012,AP
+00000766_005.png,00000766,Pleural_Thickening|Pneumonia,0,0,1,0,0,0,images_001,AP
+00019176_050.png,00019176,Edema|Pneumonia,0,0,1,1,0,0,images_009,AP
+00019021_001.png,00019021,Pneumonia,0,0,1,0,0,0,images_009,PA
+00021930_012.png,00021930,Consolidation|Pneumonia,0,0,1,0,0,0,images_010,AP
+00019176_052.png,00019176,Consolidation|Infiltration|Pneumonia,0,0,1,0,0,0,images_009,AP
+00030079_067.png,00030079,Edema|Infiltration|Pneumonia,0,0,1,1,0,0,images_012,AP
+00005618_000.png,00005618,Atelectasis|Pneumonia,0,0,1,0,0,0,images_003,AP
+00010120_029.png,00010120,Infiltration|Pneumonia,0,0,1,0,0,0,images_005,PA
+00016191_026.png,00016191,Effusion|Pneumonia,0,0,1,0,0,0,images_008,PA
+00006717_007.png,00006717,Pneumonia,0,0,1,0,0,0,images_004,PA
+00019176_064.png,00019176,Edema|Infiltration|Pneumonia,0,0,1,1,0,0,images_009,AP
+00028485_005.png,00028485,Atelectasis|Infiltration|Pneumonia,0,0,1,0,0,0,images_012,AP
+00004508_013.png,00004508,Atelectasis|Consolidation|Edema|Infiltration|Pneumonia,0,0,1,1,0,0,images_003,AP
+00000211_018.png,00000211,Cardiomegaly|Effusion|Pneumonia,0,0,1,0,0,0,images_001,AP
+00022436_000.png,00022436,Pneumonia,0,0,1,0,0,0,images_010,PA
+00012141_013.png,00012141,Edema|Effusion|Infiltration|Pneumonia,0,0,1,1,0,0,images_006,AP
+00007322_011.png,00007322,Effusion|Infiltration|Pneumonia,0,0,1,0,0,0,images_004,AP
+00018198_004.png,00018198,Pneumonia,0,0,1,0,0,0,images_008,AP
+00017191_001.png,00017191,Cardiomegaly|Effusion|Pneumonia,0,0,1,0,0,0,images_008,PA
+00021547_001.png,00021547,Edema|Infiltration|Pneumonia,0,0,1,1,0,0,images_010,AP
+00012622_012.png,00012622,Infiltration|Pneumonia,0,0,1,0,0,0,images_006,PA
+00010652_000.png,00010652,Atelectasis|Pneumonia,0,0,1,0,0,0,images_005,PA
+00005532_022.png,00005532,Infiltration|Pneumonia,0,0,1,0,0,0,images_003,PA
+00016434_001.png,00016434,Effusion|Nodule|Pneumonia,0,1,1,0,0,0,images_008,PA
+00009858_001.png,00009858,Effusion|Pneumonia,0,0,1,0,0,0,images_005,PA
+00017081_002.png,00017081,Edema|Pneumonia,0,0,1,1,0,0,images_008,AP
+00026798_001.png,00026798,Atelectasis|Effusion|Infiltration|Pneumonia,0,0,1,0,0,0,images_011,AP
+00021201_053.png,00021201,Atelectasis|Edema|Effusion|Pneumonia,0,0,1,1,0,0,images_010,AP
+00010120_008.png,00010120,Infiltration|Pneumonia,0,0,1,0,0,0,images_005,AP
+00019176_103.png,00019176,Edema|Infiltration|Pneumonia,0,0,1,1,0,0,images_009,AP
+00010478_006.png,00010478,Edema|Pneumonia,0,0,1,1,0,0,images_005,AP
+00001913_001.png,00001913,Pleural_Thickening|Pneumonia,0,0,1,0,0,0,images_002,PA
+00000218_001.png,00000218,Pneumonia,0,0,1,0,0,0,images_001,PA
+00006906_041.png,00006906,Consolidation|Pneumonia,0,0,1,0,0,0,images_004,AP
+00011147_000.png,00011147,Pneumonia,0,0,1,0,0,0,images_005,AP
+00000798_025.png,00000798,Pneumonia,0,0,1,0,0,0,images_001,AP
+00022672_006.png,00022672,Edema|Infiltration|Pneumonia,0,0,1,1,0,0,images_010,AP
+00019176_089.png,00019176,Infiltration|Pneumonia,0,0,1,0,0,0,images_009,AP
+00008691_005.png,00008691,Effusion|Pneumonia,0,0,1,0,0,0,images_004,AP
+00011973_015.png,00011973,Pneumonia,0,0,1,0,0,0,images_006,PA
+00020259_002.png,00020259,Consolidation|Infiltration|Pneumonia,0,0,1,0,0,0,images_009,AP
+00012993_014.png,00012993,Edema|Infiltration|Pneumonia,0,0,1,1,0,0,images_006,AP
+00027589_001.png,00027589,Effusion|Pneumonia,0,0,1,0,0,0,images_011,PA
+00019176_055.png,00019176,Effusion|Infiltration|Pneumonia,0,0,1,0,0,0,images_009,AP
+00001962_000.png,00001962,Atelectasis|Pneumonia,0,0,1,0,0,0,images_002,PA
+00001247_011.png,00001247,Pneumonia,0,0,1,0,0,0,images_001,AP
+00014524_005.png,00014524,Effusion|Pneumonia,0,0,1,0,0,0,images_007,PA
+00003894_005.png,00003894,Nodule|Pneumonia,0,1,1,0,0,0,images_002,PA
+00014717_002.png,00014717,Edema|Infiltration|Pneumonia,0,0,1,1,0,0,images_007,AP
+00010652_003.png,00010652,Consolidation|Infiltration|Pneumonia,0,0,1,0,0,0,images_005,AP
+00010352_022.png,00010352,Edema|Infiltration|Pneumonia,0,0,1,1,0,0,images_005,AP
+00010120_010.png,00010120,Infiltration|Pneumonia,0,0,1,0,0,0,images_005,AP
+00017753_002.png,00017753,Infiltration|Pneumonia,0,0,1,0,0,0,images_008,AP
+00022687_004.png,00022687,Infiltration|Pneumonia,0,0,1,0,0,0,images_010,PA
+00005532_004.png,00005532,Cardiomegaly|Pneumonia,0,0,1,0,0,0,images_003,PA
+00019176_030.png,00019176,Atelectasis|Pneumonia,0,0,1,0,0,0,images_009,AP
+00001511_000.png,00001511,Atelectasis|Pneumonia,0,0,1,0,0,0,images_002,AP
+00001837_002.png,00001837,Pneumonia,0,0,1,0,0,0,images_002,PA
+00000766_007.png,00000766,Edema|Effusion|Nodule|Pneumonia,0,1,1,1,0,0,images_001,AP
+00015018_003.png,00015018,Pneumonia,0,0,1,0,0,0,images_007,AP
+00001637_001.png,00001637,Pneumonia,0,0,1,0,0,0,images_002,PA
+00010471_001.png,00010471,Cardiomegaly|Effusion|Pneumonia,0,0,1,0,0,0,images_005,PA
+00013997_000.png,00013997,Pneumonia,0,0,1,0,0,0,images_007,PA
+00010165_007.png,00010165,Infiltration|Pneumonia,0,0,1,0,0,0,images_005,PA
+00001301_039.png,00001301,Edema|Effusion|Pneumonia,0,0,1,1,0,0,images_001,AP
+00000211_013.png,00000211,Cardiomegaly|Edema|Effusion|Infiltration|Pneumonia,0,0,1,1,0,0,images_001,AP
+00026629_006.png,00026629,Pneumonia,0,0,1,0,0,0,images_011,PA
+00019150_002.png,00019150,Infiltration|Pneumonia,0,0,1,0,0,0,images_009,AP
+00015572_010.png,00015572,Edema|Infiltration|Pneumonia,0,0,1,1,0,0,images_007,AP
+00019863_010.png,00019863,Atelectasis|Infiltration|Pneumonia,0,0,1,0,0,0,images_009,AP
+00021201_007.png,00021201,Edema|Effusion|Infiltration|Pneumonia,0,0,1,1,0,0,images_010,AP
+00019707_017.png,00019707,Pneumonia,0,0,1,0,0,0,images_009,AP
+00016231_002.png,00016231,Atelectasis|Pneumonia,0,0,1,0,0,0,images_008,AP
+00005274_011.png,00005274,Pneumonia,0,0,1,0,0,0,images_003,PA
+00020548_001.png,00020548,Infiltration|Pneumonia,0,0,1,0,0,0,images_009,PA
+00021201_064.png,00021201,Edema|Pneumonia,0,0,1,1,0,0,images_010,AP
+00005712_011.png,00005712,Edema|Infiltration|Mass|Pneumonia,1,0,1,1,0,0,images_003,AP
+00015809_014.png,00015809,Pneumonia,0,0,1,0,0,0,images_007,AP
+00006966_004.png,00006966,Pneumonia,0,0,1,0,0,0,images_004,PA
+00016175_002.png,00016175,Infiltration|Pneumonia,0,0,1,0,0,0,images_008,AP
+00030079_018.png,00030079,Pneumonia,0,0,1,0,0,0,images_012,AP
+00018322_002.png,00018322,Infiltration|Pneumonia,0,0,1,0,0,0,images_008,PA
+00026263_010.png,00026263,Atelectasis|Consolidation|Effusion|Pneumonia,0,0,1,0,0,0,images_011,PA
+00000831_001.png,00000831,Atelectasis|Emphysema|Infiltration|Pneumonia,0,0,1,0,0,0,images_001,AP
+00010706_000.png,00010706,Infiltration|Pneumonia,0,0,1,0,0,0,images_005,PA
+00018237_028.png,00018237,Pneumonia,0,0,1,0,0,0,images_008,PA
+00016732_027.png,00016732,Effusion|Infiltration|Pneumonia,0,0,1,0,0,0,images_008,AP
+00022631_000.png,00022631,Edema|Effusion|Infiltration|Pneumonia,0,0,1,1,0,0,images_010,PA
+00027093_002.png,00027093,Pneumothorax|Pneumonia,0,0,1,0,0,0,images_011,AP
+00000766_018.png,00000766,Edema|Effusion|Pneumonia,0,0,1,1,0,0,images_001,AP
+00014058_006.png,00014058,Atelectasis|Pneumonia,0,0,1,0,0,0,images_007,PA
+00016607_040.png,00016607,Infiltration|Pneumonia,0,0,1,0,0,0,images_008,PA
+00008638_002.png,00008638,Edema|Infiltration|Pneumonia,0,0,1,1,0,0,images_004,AP
+00000218_000.png,00000218,Infiltration|Pneumonia,0,0,1,0,0,0,images_001,PA
+00011842_002.png,00011842,Pneumonia,0,0,1,0,0,0,images_006,PA
+00018224_014.png,00018224,Edema|Infiltration|Pneumonia|Pneumothorax,0,0,1,1,0,0,images_008,AP
+00005806_002.png,00005806,Edema|Pneumonia,0,0,1,1,0,0,images_003,AP
+00027726_053.png,00027726,Infiltration|Pneumonia,0,0,1,0,0,0,images_011,AP
+00010092_035.png,00010092,Infiltration|Pneumonia,0,0,1,0,0,0,images_005,PA
+00021494_011.png,00021494,Effusion|Infiltration|Pneumonia,0,0,1,0,0,0,images_010,AP
+00013611_001.png,00013611,Pneumonia,0,0,1,0,0,0,images_006,PA
+00016130_000.png,00016130,Atelectasis|Mass|Pneumonia,1,0,1,0,0,0,images_008,PA
+00023109_003.png,00023109,Atelectasis|Effusion|Pneumonia,0,0,1,0,0,0,images_010,PA
+00025007_000.png,00025007,Infiltration|Pneumonia,0,0,1,0,0,0,images_011,PA
+00021201_065.png,00021201,Edema|Pneumonia,0,0,1,1,0,0,images_010,AP
+00010311_002.png,00010311,Effusion|Pneumonia,0,0,1,0,0,0,images_005,PA
+00021201_004.png,00021201,Atelectasis|Pneumonia,0,0,1,0,0,0,images_010,PA
+00003092_000.png,00003092,Pneumonia,0,0,1,0,0,0,images_002,PA
+00000766_017.png,00000766,Edema|Effusion|Pneumonia,0,0,1,1,0,0,images_001,AP
+00010790_005.png,00010790,Edema|Infiltration|Pneumonia,0,0,1,1,0,0,images_005,PA
+00003368_001.png,00003368,Atelectasis|Pneumonia,0,0,1,0,0,0,images_002,PA
+00017753_001.png,00017753,Infiltration|Pneumonia,0,0,1,0,0,0,images_008,AP
+00028725_005.png,00028725,Effusion|Pneumonia,0,0,1,0,0,0,images_012,PA
+00022374_008.png,00022374,Infiltration|Nodule|Pneumonia,0,1,1,0,0,0,images_010,AP
+00005138_009.png,00005138,Pneumonia,0,0,1,0,0,0,images_003,AP
+00029154_000.png,00029154,Nodule|Pneumonia,0,1,1,0,0,0,images_012,PA
+00005288_005.png,00005288,Infiltration|Pneumonia,0,0,1,0,0,0,images_003,PA
+00021710_002.png,00021710,Pneumonia,0,0,1,0,0,0,images_010,PA
+00017710_009.png,00017710,Consolidation|Pneumonia,0,0,1,0,0,0,images_008,AP
+00016728_005.png,00016728,Atelectasis|Infiltration|Pneumonia,0,0,1,0,0,0,images_008,PA
+00001200_000.png,00001200,Atelectasis|Pneumonia,0,0,1,0,0,0,images_001,AP
+00021201_019.png,00021201,Atelectasis|Effusion|Pneumonia,0,0,1,0,0,0,images_010,AP
+00019765_010.png,00019765,Atelectasis|Infiltration|Pneumonia,0,0,1,0,0,0,images_009,AP
+00005712_022.png,00005712,Edema|Infiltration|Pneumonia,0,0,1,1,0,0,images_003,AP
+00030079_066.png,00030079,Edema|Infiltration|Pneumonia,0,0,1,1,0,0,images_012,AP
+00027775_004.png,00027775,Pneumonia,0,0,1,0,0,0,images_011,PA
+00003981_016.png,00003981,Infiltration|Pneumonia,0,0,1,0,0,0,images_003,PA
+00021494_006.png,00021494,Nodule|Pneumonia,0,1,1,0,0,0,images_010,PA
+00018182_015.png,00018182,Atelectasis|Pneumonia,0,0,1,0,0,0,images_008,PA
+00016191_023.png,00016191,Atelectasis|Pneumonia,0,0,1,0,0,0,images_008,PA
+00016425_000.png,00016425,Pneumonia,0,0,1,0,0,0,images_008,PA
+00025583_005.png,00025583,Pneumonia,0,0,1,0,0,0,images_011,PA
+00018015_013.png,00018015,Atelectasis|Pneumonia,0,0,1,0,0,0,images_008,PA
+00025252_077.png,00025252,Edema|Infiltration|Pleural_Thickening|Pneumonia|Pneumothorax,0,0,1,1,0,0,images_011,AP
+00029431_001.png,00029431,Infiltration|Pneumonia,0,0,1,0,0,0,images_012,PA
+00014015_016.png,00014015,Edema|Effusion|Infiltration|Pneumonia,0,0,1,1,0,0,images_007,PA
+00019176_078.png,00019176,Edema|Infiltration|Pneumonia,0,0,1,1,0,0,images_009,AP
+00026938_000.png,00026938,Pneumonia,0,0,1,0,0,0,images_011,PA
+00015809_015.png,00015809,Pneumonia,0,0,1,0,0,0,images_007,AP
+00000798_039.png,00000798,Effusion|Infiltration|Pneumonia,0,0,1,0,0,0,images_001,AP
+00005288_011.png,00005288,Edema|Pneumonia,0,0,1,1,0,0,images_003,AP
+00013662_005.png,00013662,Pneumonia,0,0,1,0,0,0,images_006,PA
+00000261_007.png,00000261,Infiltration|Pneumonia,0,0,1,0,0,0,images_001,PA
+00016732_017.png,00016732,Atelectasis|Effusion|Pneumonia,0,0,1,0,0,0,images_008,AP
+00021201_070.png,00021201,Atelectasis|Edema|Infiltration|Pneumonia,0,0,1,1,0,0,images_010,AP
+00000766_010.png,00000766,Effusion|Pneumonia,0,0,1,0,0,0,images_001,AP
+00016967_001.png,00016967,Pleural_Thickening|Pneumonia,0,0,1,0,0,0,images_008,PA
+00000261_002.png,00000261,Pneumonia,0,0,1,0,0,0,images_001,AP
+00016231_003.png,00016231,Atelectasis|Consolidation|Pneumonia,0,0,1,0,0,0,images_008,AP
+00013662_003.png,00013662,Infiltration|Pneumonia,0,0,1,0,0,0,images_006,PA
+00016175_001.png,00016175,Infiltration|Pneumonia,0,0,1,0,0,0,images_008,PA
+00012141_022.png,00012141,Edema|Effusion|Pleural_Thickening|Pneumonia,0,0,1,1,0,0,images_006,AP
+00029431_000.png,00029431,Edema|Infiltration|Pneumonia,0,0,1,1,0,0,images_012,AP
+00005712_019.png,00005712,Edema|Pneumonia,0,0,1,1,0,0,images_003,AP
+00017698_015.png,00017698,Infiltration|Pneumonia,0,0,1,0,0,0,images_008,PA
+00015809_023.png,00015809,Nodule|Pneumonia,0,1,1,0,0,0,images_007,AP
+00021201_036.png,00021201,Pneumonia,0,0,1,0,0,0,images_010,AP
+00001745_001.png,00001745,Infiltration|Pneumonia,0,0,1,0,0,0,images_002,PA
+00021201_088.png,00021201,Edema|Effusion|Pneumonia,0,0,1,1,0,0,images_010,AP
+00021201_063.png,00021201,Edema|Pneumonia,0,0,1,1,0,0,images_010,AP
+00015809_017.png,00015809,Edema,0,0,0,1,0,0,images_007,AP
+00012048_008.png,00012048,Edema|Mass,1,0,0,1,0,0,images_006,PA
+00026828_020.png,00026828,Edema,0,0,0,1,0,0,images_011,PA
+00000211_009.png,00000211,Cardiomegaly|Consolidation|Edema|Effusion,0,0,0,1,0,0,images_001,PA
+00010496_004.png,00010496,Edema|Infiltration,0,0,0,1,0,0,images_005,AP
+00023310_007.png,00023310,Edema,0,0,0,1,0,0,images_010,AP
+00015581_007.png,00015581,Edema,0,0,0,1,0,0,images_007,AP
+00017800_003.png,00017800,Edema|Infiltration,0,0,0,1,0,0,images_008,AP
+00015895_010.png,00015895,Edema,0,0,0,1,0,0,images_007,AP
+00012626_014.png,00012626,Edema,0,0,0,1,0,0,images_006,AP
+00018778_003.png,00018778,Cardiomegaly|Consolidation|Edema|Effusion,0,0,0,1,0,0,images_009,PA
+00010352_063.png,00010352,Edema,0,0,0,1,0,0,images_005,AP
+00025228_004.png,00025228,Edema|Infiltration,0,0,0,1,0,0,images_011,AP
+00023310_005.png,00023310,Edema,0,0,0,1,0,0,images_010,AP
+00010887_025.png,00010887,Edema|Effusion,0,0,0,1,0,0,images_005,AP
+00017425_008.png,00017425,Edema|Infiltration,0,0,0,1,0,0,images_008,AP
+00010352_061.png,00010352,Cardiomegaly|Edema|Effusion,0,0,0,1,0,0,images_005,AP
+00006948_006.png,00006948,Edema|Effusion,0,0,0,1,0,0,images_004,AP
+00030079_007.png,00030079,Edema|Effusion,0,0,0,1,0,0,images_012,AP
+00001200_014.png,00001200,Edema|Effusion|Infiltration,0,0,0,1,0,0,images_001,AP
+00022684_000.png,00022684,Edema|Infiltration,0,0,0,1,0,0,images_010,AP
+00025781_003.png,00025781,Edema,0,0,0,1,0,0,images_011,AP
+00017356_008.png,00017356,Edema,0,0,0,1,0,0,images_008,AP
+00001200_013.png,00001200,Edema|Effusion|Infiltration,0,0,0,1,0,0,images_001,AP
+00001301_025.png,00001301,Edema|Effusion,0,0,0,1,0,0,images_001,AP
+00015895_008.png,00015895,Edema|Effusion|Infiltration,0,0,0,1,0,0,images_007,AP
+00005579_002.png,00005579,Edema|Effusion,0,0,0,1,0,0,images_003,PA
+00006480_005.png,00006480,Atelectasis|Edema,0,0,0,1,0,0,images_003,AP
+00022672_004.png,00022672,Atelectasis|Cardiomegaly|Consolidation|Edema|Effusion|Pleural_Thickening,0,0,0,1,0,0,images_010,AP
+00012993_009.png,00012993,Edema|Infiltration,0,0,0,1,0,0,images_006,AP
+00013546_000.png,00013546,Cardiomegaly|Edema,0,0,0,1,0,0,images_006,AP
+00025189_007.png,00025189,Edema|Effusion|Infiltration,0,0,0,1,0,0,images_011,AP
+00003459_002.png,00003459,Atelectasis|Edema,0,0,0,1,0,0,images_002,AP
+00005759_008.png,00005759,Edema|Effusion,0,0,0,1,0,0,images_003,AP
+00010824_001.png,00010824,Edema,0,0,0,1,0,0,images_005,AP
+00018224_007.png,00018224,Cardiomegaly|Edema|Nodule,0,1,0,1,0,0,images_008,AP
+00021201_062.png,00021201,Edema|Infiltration,0,0,0,1,0,0,images_010,AP
+00005579_007.png,00005579,Edema|Effusion|Infiltration,0,0,0,1,0,0,images_003,AP
+00019407_003.png,00019407,Edema,0,0,0,1,0,0,images_009,AP
+00017425_007.png,00017425,Edema|Infiltration|Mass,1,0,0,1,0,0,images_008,AP
+00014129_007.png,00014129,Edema,0,0,0,1,0,0,images_007,AP
+00025707_004.png,00025707,Edema|Effusion,0,0,0,1,0,0,images_011,AP
+00020703_021.png,00020703,Edema|Infiltration,0,0,0,1,0,0,images_009,AP
+00005759_007.png,00005759,Edema|Effusion,0,0,0,1,0,0,images_003,AP
+00005564_008.png,00005564,Edema|Infiltration,0,0,0,1,0,0,images_003,AP
+00006679_013.png,00006679,Edema,0,0,0,1,0,0,images_004,AP
+00021572_008.png,00021572,Edema|Infiltration,0,0,0,1,0,0,images_010,AP
+00013575_008.png,00013575,Edema|Infiltration,0,0,0,1,0,0,images_006,AP
+00025189_004.png,00025189,Edema,0,0,0,1,0,0,images_011,AP
+00029670_014.png,00029670,Edema,0,0,0,1,0,0,images_012,AP
+00006679_012.png,00006679,Edema,0,0,0,1,0,0,images_004,AP
+00012615_002.png,00012615,Edema|Effusion,0,0,0,1,0,0,images_006,PA
+00023325_021.png,00023325,Edema,0,0,0,1,0,0,images_010,AP
+00012626_013.png,00012626,Edema|Infiltration,0,0,0,1,0,0,images_006,PA
+00017800_007.png,00017800,Edema,0,0,0,1,0,0,images_008,AP
+00021565_019.png,00021565,Edema|Effusion,0,0,0,1,0,0,images_010,AP
+00023211_020.png,00023211,Edema|Infiltration,0,0,0,1,0,0,images_010,AP
+00005759_005.png,00005759,Edema|Infiltration,0,0,0,1,0,0,images_003,PA
+00017961_012.png,00017961,Edema|Effusion,0,0,0,1,0,0,images_008,AP
+00016315_001.png,00016315,Edema,0,0,0,1,0,0,images_008,AP
+00029672_009.png,00029672,Edema|Effusion,0,0,0,1,0,0,images_012,AP
+00001787_000.png,00001787,Edema|Infiltration,0,0,0,1,0,0,images_002,AP
+00017081_011.png,00017081,Edema|Pneumothorax,0,0,0,1,0,0,images_008,AP
+00023310_006.png,00023310,Edema,0,0,0,1,0,0,images_010,AP
+00011915_004.png,00011915,Consolidation|Edema|Effusion,0,0,0,1,0,0,images_006,AP
+00000938_002.png,00000938,Edema,0,0,0,1,0,0,images_001,AP
+00012256_002.png,00012256,Edema|Effusion|Infiltration,0,0,0,1,0,0,images_006,AP
+00010496_003.png,00010496,Edema|Infiltration,0,0,0,1,0,0,images_005,AP
+00012993_017.png,00012993,Edema,0,0,0,1,0,0,images_006,AP
+00001301_020.png,00001301,Edema,0,0,0,1,0,0,images_001,AP
+00005288_010.png,00005288,Edema,0,0,0,1,0,0,images_003,AP
+00007944_003.png,00007944,Edema,0,0,0,1,0,0,images_004,AP
+00029991_007.png,00029991,Edema|Effusion|Infiltration,0,0,0,1,0,0,images_012,AP
+00020158_023.png,00020158,Cardiomegaly|Edema|Effusion|Infiltration,0,0,0,1,0,0,images_009,AP
+00004508_012.png,00004508,Edema,0,0,0,1,0,0,images_003,AP
+00007519_003.png,00007519,Edema|Effusion|Infiltration,0,0,0,1,0,0,images_004,PA
+00025062_001.png,00025062,Edema|Infiltration,0,0,0,1,0,0,images_011,PA
+00010142_009.png,00010142,Atelectasis|Edema|Effusion,0,0,0,1,0,0,images_005,AP
+00015843_016.png,00015843,Edema|Effusion|Infiltration,0,0,0,1,0,0,images_007,AP
+00020703_004.png,00020703,Cardiomegaly|Edema|Effusion,0,0,0,1,0,0,images_009,PA
+00025303_024.png,00025303,Edema|Infiltration,0,0,0,1,0,0,images_011,AP
+00006679_001.png,00006679,Atelectasis|Edema,0,0,0,1,0,0,images_004,AP
+00005138_003.png,00005138,Edema,0,0,0,1,0,0,images_003,PA
+00013849_006.png,00013849,Edema|Effusion,0,0,0,1,0,0,images_007,AP
+00012355_009.png,00012355,Edema|Effusion,0,0,0,1,0,0,images_006,AP
+00027726_003.png,00027726,Edema|Infiltration,0,0,0,1,0,0,images_011,AP
+00030079_005.png,00030079,Edema|Effusion,0,0,0,1,0,0,images_012,AP
+00027782_008.png,00027782,Edema|Effusion,0,0,0,1,0,0,images_011,AP
+00011915_005.png,00011915,Consolidation|Edema|Effusion,0,0,0,1,0,0,images_006,AP
+00006906_025.png,00006906,Edema|Infiltration,0,0,0,1,0,0,images_004,AP
+00023128_024.png,00023128,Edema|Infiltration,0,0,0,1,0,0,images_010,PA
+00019863_014.png,00019863,Edema|Infiltration,0,0,0,1,0,0,images_009,PA
+00030570_004.png,00030570,Edema,0,0,0,1,0,0,images_012,AP
+00007620_009.png,00007620,Edema|Infiltration,0,0,0,1,0,0,images_004,AP
+00030059_008.png,00030059,Atelectasis|Consolidation|Edema|Effusion,0,0,0,1,0,0,images_012,AP
+00028846_003.png,00028846,Edema,0,0,0,1,0,0,images_012,AP
+00025252_048.png,00025252,Edema,0,0,0,1,0,0,images_011,AP
+00010352_021.png,00010352,Edema|Effusion|Infiltration,0,0,0,1,0,0,images_005,PA
+00023310_003.png,00023310,Edema|Infiltration,0,0,0,1,0,0,images_010,AP
+00013849_016.png,00013849,Edema|Effusion|Infiltration,0,0,0,1,0,0,images_007,AP
+00010887_026.png,00010887,Edema|Infiltration,0,0,0,1,0,0,images_005,AP
+00006391_001.png,00006391,Atelectasis|Edema,0,0,0,1,0,0,images_003,AP
+00018091_011.png,00018091,Edema|Infiltration|Mass,1,0,0,1,0,0,images_008,AP
+00013575_007.png,00013575,Edema|Infiltration,0,0,0,1,0,0,images_006,AP
+00021572_010.png,00021572,Edema|Infiltration,0,0,0,1,0,0,images_010,AP
+00020437_002.png,00020437,Edema|Pneumothorax,0,0,0,1,0,0,images_009,AP
+00013937_004.png,00013937,Edema,0,0,0,1,0,0,images_007,AP
+00020703_008.png,00020703,Edema|Effusion|Mass,1,0,0,1,0,0,images_009,PA
+00009234_001.png,00009234,Edema|Infiltration,0,0,0,1,0,0,images_005,AP
+00011973_002.png,00011973,Edema,0,0,0,1,0,0,images_006,AP
+00021463_005.png,00021463,Atelectasis|Edema|Effusion|Hernia|Infiltration,0,0,0,1,0,0,images_010,AP
+00011322_006.png,00011322,Cardiomegaly|Edema,0,0,0,1,0,0,images_005,AP
+00019177_002.png,00019177,Edema|Effusion|Infiltration,0,0,0,1,0,0,images_009,AP
+00017425_003.png,00017425,Edema|Infiltration,0,0,0,1,0,0,images_008,AP
+00019994_002.png,00019994,Edema,0,0,0,1,0,0,images_009,AP
+00000211_004.png,00000211,Cardiomegaly|Edema|Effusion|Infiltration,0,0,0,1,0,0,images_001,PA
+00017081_000.png,00017081,Edema,0,0,0,1,0,0,images_008,AP
+00010478_005.png,00010478,Edema|Effusion,0,0,0,1,0,0,images_005,AP
+00001301_010.png,00001301,Edema|Infiltration,0,0,0,1,0,0,images_001,AP
+00025505_003.png,00025505,Edema|Infiltration,0,0,0,1,0,0,images_011,AP
+00013073_004.png,00013073,Edema,0,0,0,1,0,0,images_006,PA
+00008707_003.png,00008707,Edema|Infiltration,0,0,0,1,0,0,images_004,AP
+00001301_033.png,00001301,Edema|Infiltration,0,0,0,1,0,0,images_001,AP
+00011859_016.png,00011859,Edema,0,0,0,1,0,0,images_006,AP
+00018237_021.png,00018237,Edema|Effusion,0,0,0,1,0,0,images_008,AP
+00018778_005.png,00018778,Consolidation|Edema|Effusion|Infiltration,0,0,0,1,0,0,images_009,AP
+00000211_039.png,00000211,Cardiomegaly|Edema,0,0,0,1,0,0,images_001,AP
+00006472_002.png,00006472,Edema,0,0,0,1,0,0,images_003,AP
+00022672_002.png,00022672,Cardiomegaly|Consolidation|Edema|Effusion|Pleural_Thickening,0,0,0,1,0,0,images_010,AP
+00018091_012.png,00018091,Edema|Nodule,0,1,0,1,0,0,images_008,AP
+00029670_010.png,00029670,Edema|Infiltration,0,0,0,1,0,0,images_012,AP
+00027726_007.png,00027726,Edema,0,0,0,1,0,0,images_011,AP
+00013467_022.png,00013467,Edema|Infiltration,0,0,0,1,0,0,images_006,AP
+00013849_014.png,00013849,Edema|Effusion|Infiltration,0,0,0,1,0,0,images_007,AP
+00023168_012.png,00023168,Edema|Effusion|Infiltration,0,0,0,1,0,0,images_010,AP
+00010471_004.png,00010471,Edema,0,0,0,1,0,0,images_005,AP
+00028846_002.png,00028846,Edema,0,0,0,1,0,0,images_012,AP
+00016315_002.png,00016315,Edema,0,0,0,1,0,0,images_008,AP
+00001301_041.png,00001301,Edema|Infiltration,0,0,0,1,0,0,images_001,AP
+00019407_002.png,00019407,Edema,0,0,0,1,0,0,images_009,AP
+00029670_007.png,00029670,Atelectasis|Consolidation|Edema|Effusion,0,0,0,1,0,0,images_012,AP
+00016607_020.png,00016607,Edema,0,0,0,1,0,0,images_008,AP
+00005288_004.png,00005288,Edema,0,0,0,1,0,0,images_003,AP
+00012878_001.png,00012878,Edema,0,0,0,1,0,0,images_006,AP
+00011835_001.png,00011835,Edema,0,0,0,1,0,0,images_006,AP
+00019150_006.png,00019150,Consolidation|Edema|Infiltration,0,0,0,1,0,0,images_009,AP
+00018175_032.png,00018175,Atelectasis|Edema,0,0,0,1,0,0,images_008,AP
+00004508_015.png,00004508,Edema|Infiltration,0,0,0,1,0,0,images_003,AP
+00023325_003.png,00023325,Edema|Effusion,0,0,0,1,0,0,images_010,AP
+00019308_009.png,00019308,Edema|Effusion|Infiltration,0,0,0,1,0,0,images_009,AP
+00020158_024.png,00020158,Edema|Infiltration,0,0,0,1,0,0,images_009,AP
+00018091_013.png,00018091,Edema|Infiltration|Mass,1,0,0,1,0,0,images_008,AP
+00029991_006.png,00029991,Edema|Infiltration,0,0,0,1,0,0,images_012,AP
+00017645_018.png,00017645,Edema|Effusion|Mass|Pneumothorax,1,0,0,1,0,0,images_008,PA
+00001301_026.png,00001301,Edema|Effusion,0,0,0,1,0,0,images_001,AP
+00019407_005.png,00019407,Edema|Nodule,0,1,0,1,0,0,images_009,AP
+00017800_005.png,00017800,Consolidation|Edema,0,0,0,1,0,0,images_008,AP
+00028044_001.png,00028044,Edema|Effusion|Infiltration,0,0,0,1,0,0,images_011,AP
+00029670_008.png,00029670,Atelectasis|Consolidation|Edema|Effusion|Infiltration,0,0,0,1,0,0,images_012,AP
+00000211_006.png,00000211,Cardiomegaly|Edema|Effusion|Fibrosis|Infiltration,0,0,0,1,1,0,images_001,PA
+00013843_001.png,00013843,Atelectasis|Edema,0,0,0,1,0,0,images_007,AP
+00014058_001.png,00014058,Cardiomegaly|Edema,0,0,0,1,0,0,images_007,PA
+00010535_002.png,00010535,Edema|Infiltration,0,0,0,1,0,0,images_005,PA
+00009838_004.png,00009838,Edema|Infiltration,0,0,0,1,0,0,images_005,PA
+00001006_006.png,00001006,Edema,0,0,0,1,0,0,images_001,AP
+00020703_017.png,00020703,Edema|Effusion|Mass,1,0,0,1,0,0,images_009,PA
+00026016_003.png,00026016,Edema|Effusion,0,0,0,1,0,0,images_011,AP
+00016638_002.png,00016638,Edema|Effusion|Infiltration,0,0,0,1,0,0,images_008,AP
+00030068_003.png,00030068,Atelectasis|Edema|Infiltration,0,0,0,1,0,0,images_012,PA
+00001200_012.png,00001200,Edema|Effusion|Infiltration,0,0,0,1,0,0,images_001,AP
+00018175_012.png,00018175,Atelectasis|Edema|Infiltration,0,0,0,1,0,0,images_008,AP
+00012878_002.png,00012878,Edema,0,0,0,1,0,0,images_006,AP
+00013534_001.png,00013534,Edema,0,0,0,1,0,0,images_006,AP
+00022672_003.png,00022672,Cardiomegaly|Consolidation|Edema|Effusion,0,0,0,1,0,0,images_010,AP
+00030570_002.png,00030570,Edema|Infiltration,0,0,0,1,0,0,images_012,AP
+00018237_019.png,00018237,Edema|Infiltration,0,0,0,1,0,0,images_008,PA
+00001301_012.png,00001301,Edema|Infiltration,0,0,0,1,0,0,images_001,AP
+00011757_004.png,00011757,Edema|Infiltration,0,0,0,1,0,0,images_006,AP
+00010887_027.png,00010887,Edema,0,0,0,1,0,0,images_005,AP
+00012141_011.png,00012141,Edema|Infiltration,0,0,0,1,0,0,images_006,AP
+00004508_014.png,00004508,Edema|Infiltration,0,0,0,1,0,0,images_003,AP
+00023128_005.png,00023128,Edema,0,0,0,1,0,0,images_010,PA
+00028044_000.png,00028044,Edema|Effusion|Infiltration,0,0,0,1,0,0,images_011,AP
+00029670_006.png,00029670,Edema|Infiltration,0,0,0,1,0,0,images_012,AP
+00018251_007.png,00018251,Edema,0,0,0,1,0,0,images_008,AP
+00017081_008.png,00017081,Edema|Infiltration,0,0,0,1,0,0,images_008,AP
+00023048_000.png,00023048,Edema,0,0,0,1,0,0,images_010,AP
+00023025_005.png,00023025,Edema|Infiltration,0,0,0,1,0,0,images_010,AP
+00016624_000.png,00016624,Cardiomegaly|Edema|Effusion|Pleural_Thickening,0,0,0,1,0,0,images_008,AP
+00018091_015.png,00018091,Edema,0,0,0,1,0,0,images_008,AP
+00026933_003.png,00026933,Edema|Effusion,0,0,0,1,0,0,images_011,AP
+00002244_000.png,00002244,Consolidation|Edema,0,0,0,1,0,0,images_002,PA
+00012993_018.png,00012993,Edema|Infiltration,0,0,0,1,0,0,images_006,AP
+00017081_010.png,00017081,Edema|Effusion,0,0,0,1,0,0,images_008,AP
+00017800_004.png,00017800,Edema|Infiltration,0,0,0,1,0,0,images_008,AP
+00012141_021.png,00012141,Edema|Effusion,0,0,0,1,0,0,images_006,AP
+00018091_014.png,00018091,Edema,0,0,0,1,0,0,images_008,AP
+00011322_008.png,00011322,Edema,0,0,0,1,0,0,images_005,PA
+00012626_015.png,00012626,Edema|Effusion|Infiltration,0,0,0,1,0,0,images_006,PA
+00018942_001.png,00018942,Atelectasis|Edema|Infiltration|Mass,1,0,0,1,0,0,images_009,PA
+00000211_007.png,00000211,Cardiomegaly|Edema,0,0,0,1,0,0,images_001,PA
+00013108_001.png,00013108,Atelectasis|Edema|Nodule,0,1,0,1,0,0,images_006,AP
+00014058_002.png,00014058,Edema,0,0,0,1,0,0,images_007,PA
+00010142_007.png,00010142,Edema,0,0,0,1,0,0,images_005,AP
+00012993_019.png,00012993,Edema|Infiltration,0,0,0,1,0,0,images_006,AP
+00013937_005.png,00013937,Edema,0,0,0,1,0,0,images_007,PA
+00018237_026.png,00018237,Edema|Infiltration,0,0,0,1,0,0,images_008,PA
+00018237_025.png,00018237,Atelectasis|Edema|Infiltration,0,0,0,1,0,0,images_008,AP
+00021212_004.png,00021212,Edema|Infiltration,0,0,0,1,0,0,images_010,AP
+00027726_010.png,00027726,Edema|Infiltration,0,0,0,1,0,0,images_011,AP
+00012931_008.png,00012931,Edema|Infiltration,0,0,0,1,0,0,images_006,PA
+00027726_011.png,00027726,Edema,0,0,0,1,0,0,images_011,AP
+00014058_003.png,00014058,Cardiomegaly|Edema,0,0,0,1,0,0,images_007,AP
+00012129_003.png,00012129,Atelectasis|Edema,0,0,0,1,0,0,images_006,AP
+00010352_058.png,00010352,Edema|Effusion,0,0,0,1,0,0,images_005,AP
+00001301_042.png,00001301,Atelectasis|Cardiomegaly|Edema|Effusion|Infiltration|Pneumothorax,0,0,0,1,0,0,images_001,AP
+00014849_002.png,00014849,Edema|Emphysema,0,0,0,1,0,0,images_007,AP
+00018175_013.png,00018175,Atelectasis|Edema|Infiltration,0,0,0,1,0,0,images_008,AP
+00028544_004.png,00028544,Edema|Effusion|Pneumothorax,0,0,0,1,0,0,images_012,AP
+00020158_022.png,00020158,Cardiomegaly|Edema|Effusion|Infiltration|Nodule,0,1,0,1,0,0,images_009,AP
+00027726_008.png,00027726,Edema,0,0,0,1,0,0,images_011,AP
+00015809_016.png,00015809,Edema,0,0,0,1,0,0,images_007,AP
+00006472_001.png,00006472,Edema,0,0,0,1,0,0,images_003,AP
+00001381_005.png,00001381,Edema|Nodule,0,1,0,1,0,0,images_002,AP
+00025662_007.png,00025662,Atelectasis|Edema,0,0,0,1,0,0,images_011,AP
+00030636_006.png,00030636,Atelectasis|Edema|Infiltration|Pleural_Thickening,0,0,0,1,0,0,images_012,AP
+00017356_007.png,00017356,Edema|Effusion|Infiltration,0,0,0,1,0,0,images_008,AP
+00014174_012.png,00014174,Cardiomegaly|Edema,0,0,0,1,0,0,images_007,AP
+00001787_005.png,00001787,Edema,0,0,0,1,0,0,images_002,AP
+00020429_010.png,00020429,Atelectasis|Cardiomegaly|Edema|Effusion|Infiltration,0,0,0,1,0,0,images_009,AP
+00005288_003.png,00005288,Edema|Infiltration,0,0,0,1,0,0,images_003,AP
+00012993_025.png,00012993,Edema|Infiltration,0,0,0,1,0,0,images_006,PA
+00012615_001.png,00012615,Edema|Effusion,0,0,0,1,0,0,images_006,AP
+00012626_016.png,00012626,Edema|Infiltration,0,0,0,1,0,0,images_006,AP
+00028485_000.png,00028485,Edema|Effusion,0,0,0,1,0,0,images_012,AP
+00005895_011.png,00005895,Edema|Effusion|Infiltration,0,0,0,1,0,0,images_003,AP
+00000678_000.png,00000678,Edema,0,0,0,1,0,0,images_001,AP
+00023325_004.png,00023325,Edema|Effusion,0,0,0,1,0,0,images_010,AP
+00020703_003.png,00020703,Cardiomegaly|Edema|Effusion,0,0,0,1,0,0,images_009,AP
+00010887_023.png,00010887,Edema|Effusion|Infiltration,0,0,0,1,0,0,images_005,AP
+00012931_023.png,00012931,Atelectasis|Edema|Infiltration,0,0,0,1,0,0,images_006,AP
+00012409_000.png,00012409,Fibrosis,0,0,0,0,1,0,images_006,PA
+00001384_001.png,00001384,Atelectasis|Cardiomegaly|Fibrosis,0,0,0,0,1,0,images_002,PA
+00007034_074.png,00007034,Fibrosis|Pneumothorax,0,0,0,0,1,0,images_004,AP
+00017858_000.png,00017858,Fibrosis,0,0,0,0,1,0,images_008,AP
+00002146_000.png,00002146,Fibrosis,0,0,0,0,1,0,images_002,PA
+00000766_003.png,00000766,Fibrosis,0,0,0,0,1,0,images_001,PA
+00023156_005.png,00023156,Emphysema|Fibrosis|Infiltration|Pneumothorax,0,0,0,0,1,0,images_010,PA
+00009773_000.png,00009773,Fibrosis,0,0,0,0,1,0,images_005,PA
+00002760_000.png,00002760,Fibrosis,0,0,0,0,1,0,images_002,PA
+00000211_031.png,00000211,Fibrosis|Pleural_Thickening,0,0,0,0,1,0,images_001,PA
+00014050_000.png,00014050,Fibrosis,0,0,0,0,1,0,images_007,PA
+00017893_003.png,00017893,Fibrosis|Infiltration|Pleural_Thickening,0,0,0,0,1,0,images_008,PA
+00015858_001.png,00015858,Fibrosis|Pleural_Thickening,0,0,0,0,1,0,images_007,PA
+00000302_000.png,00000302,Atelectasis|Fibrosis,0,0,0,0,1,0,images_001,PA
+00003470_000.png,00003470,Effusion|Fibrosis|Pleural_Thickening,0,0,0,0,1,0,images_002,PA
+00007034_075.png,00007034,Fibrosis|Pneumothorax,0,0,0,0,1,0,images_004,AP
+00018015_020.png,00018015,Fibrosis|Pleural_Thickening,0,0,0,0,1,0,images_008,PA
+00013046_000.png,00013046,Fibrosis,0,0,0,0,1,0,images_006,AP
+00014879_010.png,00014879,Fibrosis|Pleural_Thickening,0,0,0,0,1,0,images_007,AP
+00002820_000.png,00002820,Fibrosis,0,0,0,0,1,0,images_002,PA
+00016244_005.png,00016244,Fibrosis,0,0,0,0,1,0,images_008,PA
+00008791_005.png,00008791,Atelectasis|Fibrosis,0,0,0,0,1,0,images_004,PA
+00005653_009.png,00005653,Fibrosis|Pleural_Thickening,0,0,0,0,1,0,images_003,PA
+00003663_003.png,00003663,Atelectasis|Consolidation|Fibrosis|Infiltration,0,0,0,0,1,0,images_002,PA
+00030252_001.png,00030252,Fibrosis|Nodule,0,1,0,0,1,0,images_012,PA
+00010439_000.png,00010439,Fibrosis|Pleural_Thickening,0,0,0,0,1,0,images_005,PA
+00012622_034.png,00012622,Fibrosis,0,0,0,0,1,0,images_006,PA
+00014849_000.png,00014849,Fibrosis,0,0,0,0,1,0,images_007,PA
+00018806_005.png,00018806,Fibrosis,0,0,0,0,1,0,images_009,PA
+00003016_000.png,00003016,Fibrosis,0,0,0,0,1,0,images_002,PA
+00005589_004.png,00005589,Atelectasis|Fibrosis,0,0,0,0,1,0,images_003,PA
+00015151_000.png,00015151,Fibrosis|Infiltration,0,0,0,0,1,0,images_007,PA
+00012481_000.png,00012481,Fibrosis,0,0,0,0,1,0,images_006,PA
+00001006_003.png,00001006,Fibrosis|Nodule,0,1,0,0,1,0,images_001,AP
+00009996_014.png,00009996,Effusion|Fibrosis,0,0,0,0,1,0,images_005,PA
+00015056_001.png,00015056,Fibrosis,0,0,0,0,1,0,images_007,PA
+00008211_001.png,00008211,Fibrosis,0,0,0,0,1,0,images_004,PA
+00010271_000.png,00010271,Fibrosis,0,0,0,0,1,0,images_005,PA
+00014870_002.png,00014870,Fibrosis,0,0,0,0,1,0,images_007,PA
+00008947_003.png,00008947,Effusion|Fibrosis|Mass,1,0,0,0,1,0,images_004,PA
+00007471_005.png,00007471,Fibrosis,0,0,0,0,1,0,images_004,PA
+00017967_000.png,00017967,Fibrosis|Infiltration,0,0,0,0,1,0,images_008,PA
+00014058_014.png,00014058,Fibrosis,0,0,0,0,1,0,images_007,PA
+00025431_000.png,00025431,Fibrosis,0,0,0,0,1,0,images_011,PA
+00006717_006.png,00006717,Fibrosis,0,0,0,0,1,0,images_004,PA
+00019860_010.png,00019860,Atelectasis|Cardiomegaly|Effusion|Fibrosis|Pleural_Thickening,0,0,0,0,1,0,images_009,PA
+00011322_001.png,00011322,Cardiomegaly|Fibrosis|Infiltration,0,0,0,0,1,0,images_005,PA
+00001052_001.png,00001052,Fibrosis|Infiltration,0,0,0,0,1,0,images_001,PA
+00007138_012.png,00007138,Effusion|Fibrosis|Mass,1,0,0,0,1,0,images_004,AP
+00030702_000.png,00030702,Fibrosis,0,0,0,0,1,0,images_012,PA
+00007034_023.png,00007034,Fibrosis,0,0,0,0,1,0,images_004,PA
+00018427_000.png,00018427,Fibrosis|Infiltration|Pleural_Thickening,0,0,0,0,1,0,images_009,PA
+00010120_027.png,00010120,Fibrosis,0,0,0,0,1,0,images_005,AP
+00009669_006.png,00009669,Fibrosis,0,0,0,0,1,0,images_005,AP
+00014433_000.png,00014433,Atelectasis|Fibrosis,0,0,0,0,1,0,images_007,PA
+00018015_016.png,00018015,Fibrosis,0,0,0,0,1,0,images_008,PA
+00000388_000.png,00000388,Fibrosis,0,0,0,0,1,0,images_001,PA
+00017858_003.png,00017858,Fibrosis|Infiltration,0,0,0,0,1,0,images_008,AP
+00021201_000.png,00021201,Fibrosis|Pleural_Thickening,0,0,0,0,1,0,images_010,PA
+00016732_005.png,00016732,Atelectasis|Consolidation|Effusion|Fibrosis,0,0,0,0,1,0,images_008,AP
+00001989_004.png,00001989,Fibrosis,0,0,0,0,1,0,images_002,AP
+00007228_000.png,00007228,Fibrosis,0,0,0,0,1,0,images_004,PA
+00030252_000.png,00030252,Fibrosis|Nodule,0,1,0,0,1,0,images_012,PA
+00017807_002.png,00017807,Fibrosis,0,0,0,0,1,0,images_008,PA
+00017066_000.png,00017066,Fibrosis,0,0,0,0,1,0,images_008,PA
+00026745_000.png,00026745,Fibrosis,0,0,0,0,1,0,images_011,PA
+00007034_005.png,00007034,Fibrosis|Infiltration,0,0,0,0,1,0,images_004,AP
+00011932_004.png,00011932,Fibrosis|Infiltration,0,0,0,0,1,0,images_006,PA
+00018711_000.png,00018711,Fibrosis,0,0,0,0,1,0,images_009,PA
+00029785_000.png,00029785,Fibrosis,0,0,0,0,1,0,images_012,PA
+00000363_000.png,00000363,Fibrosis|Infiltration,0,0,0,0,1,0,images_001,PA
+00010652_005.png,00010652,Fibrosis,0,0,0,0,1,0,images_005,PA
+00014849_010.png,00014849,Consolidation|Fibrosis,0,0,0,0,1,0,images_007,PA
+00008903_002.png,00008903,Fibrosis,0,0,0,0,1,0,images_004,PA
+00017095_000.png,00017095,Fibrosis|Nodule,0,1,0,0,1,0,images_008,PA
+00005267_001.png,00005267,Atelectasis|Fibrosis,0,0,0,0,1,0,images_003,PA
+00015056_003.png,00015056,Fibrosis,0,0,0,0,1,0,images_007,PA
+00000997_004.png,00000997,Fibrosis|Pleural_Thickening,0,0,0,0,1,0,images_001,PA
+00016244_001.png,00016244,Fibrosis,0,0,0,0,1,0,images_008,PA
+00014752_000.png,00014752,Fibrosis|Pleural_Thickening,0,0,0,0,1,0,images_007,PA
+00011322_000.png,00011322,Fibrosis,0,0,0,0,1,0,images_005,PA
+00000092_002.png,00000092,Fibrosis,0,0,0,0,1,0,images_001,PA
+00017698_012.png,00017698,Atelectasis|Effusion|Fibrosis|Pleural_Thickening,0,0,0,0,1,0,images_008,PA
+00023082_000.png,00023082,Effusion|Fibrosis,0,0,0,0,1,0,images_010,PA
+00001170_049.png,00001170,Fibrosis,0,0,0,0,1,0,images_001,PA
+00027974_000.png,00027974,Atelectasis|Fibrosis,0,0,0,0,1,0,images_011,PA
+00007117_000.png,00007117,Fibrosis,0,0,0,0,1,0,images_004,PA
+00009301_002.png,00009301,Atelectasis|Fibrosis,0,0,0,0,1,0,images_005,PA
+00009021_012.png,00009021,Fibrosis,0,0,0,0,1,0,images_004,PA
+00017189_000.png,00017189,Fibrosis,0,0,0,0,1,0,images_008,PA
+00008367_000.png,00008367,Fibrosis,0,0,0,0,1,0,images_004,PA
+00014849_011.png,00014849,Fibrosis,0,0,0,0,1,0,images_007,PA
+00023325_018.png,00023325,Atelectasis|Fibrosis,0,0,0,0,1,0,images_010,AP
+00019176_087.png,00019176,Fibrosis|Infiltration,0,0,0,0,1,0,images_009,AP
+00008339_008.png,00008339,Atelectasis|Fibrosis,0,0,0,0,1,0,images_004,PA
+00000997_001.png,00000997,Fibrosis,0,0,0,0,1,0,images_001,PA
+00017776_000.png,00017776,Atelectasis|Fibrosis,0,0,0,0,1,0,images_008,PA
+00000997_003.png,00000997,Fibrosis,0,0,0,0,1,0,images_001,PA
+00005360_005.png,00005360,Consolidation|Fibrosis|Pleural_Thickening,0,0,0,0,1,0,images_003,PA
+00023325_017.png,00023325,Effusion|Fibrosis,0,0,0,0,1,0,images_010,AP
+00017007_002.png,00017007,Effusion|Fibrosis,0,0,0,0,1,0,images_008,PA
+00018859_000.png,00018859,Atelectasis|Fibrosis|Nodule,0,1,0,0,1,0,images_009,PA
+00010092_048.png,00010092,Fibrosis|Mass|Nodule,1,1,0,0,1,0,images_005,PA
+00015360_000.png,00015360,Atelectasis|Effusion|Fibrosis,0,0,0,0,1,0,images_007,PA
+00022063_000.png,00022063,Fibrosis,0,0,0,0,1,0,images_010,PA
+00006258_000.png,00006258,Fibrosis,0,0,0,0,1,0,images_003,PA
+00010841_008.png,00010841,Fibrosis,0,0,0,0,1,0,images_005,PA
+00008583_002.png,00008583,Fibrosis|Pneumothorax,0,0,0,0,1,0,images_004,PA
+00017040_000.png,00017040,Atelectasis|Fibrosis,0,0,0,0,1,0,images_008,PA
+00011792_002.png,00011792,Effusion|Fibrosis|Infiltration,0,0,0,0,1,0,images_006,PA
+00000306_000.png,00000306,Fibrosis|Infiltration,0,0,0,0,1,0,images_001,PA
+00005328_000.png,00005328,Fibrosis|Pleural_Thickening,0,0,0,0,1,0,images_003,PA
+00017258_007.png,00017258,Effusion|Fibrosis,0,0,0,0,1,0,images_008,PA
+00008267_000.png,00008267,Fibrosis,0,0,0,0,1,0,images_004,PA
+00000280_002.png,00000280,Fibrosis,0,0,0,0,1,0,images_001,PA
+00013382_000.png,00013382,Fibrosis,0,0,0,0,1,0,images_006,PA
+00000359_007.png,00000359,Fibrosis,0,0,0,0,1,0,images_001,PA
+00000981_000.png,00000981,Fibrosis|Infiltration,0,0,0,0,1,0,images_001,PA
+00018806_000.png,00018806,Fibrosis,0,0,0,0,1,0,images_009,PA
+00017991_008.png,00017991,Fibrosis,0,0,0,0,1,0,images_008,PA
+00013884_001.png,00013884,Fibrosis,0,0,0,0,1,0,images_007,PA
+00010677_025.png,00010677,Fibrosis|Infiltration|Pneumothorax,0,0,0,0,1,0,images_005,AP
+00002872_000.png,00002872,Fibrosis,0,0,0,0,1,0,images_002,PA
+00017258_005.png,00017258,Effusion|Fibrosis,0,0,0,0,1,0,images_008,PA
+00002118_002.png,00002118,Fibrosis,0,0,0,0,1,0,images_002,PA
+00000218_005.png,00000218,Fibrosis,0,0,0,0,1,0,images_001,PA
+00004991_004.png,00004991,Fibrosis,0,0,0,0,1,0,images_003,AP
+00016413_001.png,00016413,Fibrosis,0,0,0,0,1,0,images_008,AP
+00019306_001.png,00019306,Fibrosis|Infiltration|Nodule,0,1,0,0,1,0,images_009,PA
+00019088_000.png,00019088,Fibrosis|Mass,1,0,0,0,1,0,images_009,AP
+00000545_004.png,00000545,Fibrosis,0,0,0,0,1,0,images_001,PA
+00011214_001.png,00011214,Fibrosis,0,0,0,0,1,0,images_005,PA
+00004305_000.png,00004305,Atelectasis|Fibrosis,0,0,0,0,1,0,images_003,PA
+00020703_001.png,00020703,Fibrosis|Nodule,0,1,0,0,1,0,images_009,PA
+00007318_000.png,00007318,Fibrosis,0,0,0,0,1,0,images_004,PA
+00017606_001.png,00017606,Fibrosis|Pleural_Thickening,0,0,0,0,1,0,images_008,PA
+00002610_000.png,00002610,Emphysema|Fibrosis,0,0,0,0,1,0,images_002,PA
+00000092_001.png,00000092,Effusion|Fibrosis,0,0,0,0,1,0,images_001,PA
+00017753_000.png,00017753,Fibrosis|Infiltration|Pleural_Thickening,0,0,0,0,1,0,images_008,PA
+00017167_006.png,00017167,Fibrosis,0,0,0,0,1,0,images_008,PA
+00020471_000.png,00020471,Fibrosis,0,0,0,0,1,0,images_009,PA
+00011543_002.png,00011543,Fibrosis,0,0,0,0,1,0,images_005,PA
+00017858_004.png,00017858,Fibrosis|Infiltration,0,0,0,0,1,0,images_008,AP
+00010677_024.png,00010677,Fibrosis|Infiltration|Pneumothorax,0,0,0,0,1,0,images_005,AP
+00005532_035.png,00005532,Fibrosis,0,0,0,0,1,0,images_003,PA
+00014058_013.png,00014058,Fibrosis,0,0,0,0,1,0,images_007,PA
+00020259_000.png,00020259,Atelectasis|Fibrosis,0,0,0,0,1,0,images_009,PA
+00005612_008.png,00005612,Effusion|Fibrosis|Pleural_Thickening,0,0,0,0,1,0,images_003,PA
+00014174_021.png,00014174,Fibrosis|Infiltration,0,0,0,0,1,0,images_007,PA
+00007034_081.png,00007034,Atelectasis|Effusion|Fibrosis,0,0,0,0,1,0,images_004,AP
+00013884_004.png,00013884,Fibrosis,0,0,0,0,1,0,images_007,PA
+00017991_010.png,00017991,Fibrosis|Infiltration,0,0,0,0,1,0,images_008,PA
+00012445_000.png,00012445,Fibrosis,0,0,0,0,1,0,images_006,PA
+00016416_000.png,00016416,Fibrosis|Infiltration|Pleural_Thickening,0,0,0,0,1,0,images_008,PA
+00004991_003.png,00004991,Fibrosis,0,0,0,0,1,0,images_003,PA
+00000232_000.png,00000232,Fibrosis,0,0,0,0,1,0,images_001,PA
+00009867_001.png,00009867,Atelectasis|Fibrosis|Nodule,0,1,0,0,1,0,images_005,PA
+00010677_026.png,00010677,Fibrosis,0,0,0,0,1,0,images_005,AP
+00000092_003.png,00000092,Fibrosis,0,0,0,0,1,0,images_001,PA
+00008583_001.png,00008583,Fibrosis,0,0,0,0,1,0,images_004,PA
+00019176_086.png,00019176,Fibrosis|Infiltration,0,0,0,0,1,0,images_009,AP
+00018335_004.png,00018335,Fibrosis,0,0,0,0,1,0,images_008,PA
+00013216_001.png,00013216,Fibrosis|Infiltration,0,0,0,0,1,0,images_006,PA
+00005499_000.png,00005499,Fibrosis,0,0,0,0,1,0,images_003,PA
+00013172_000.png,00013172,Fibrosis,0,0,0,0,1,0,images_006,PA
+00014050_004.png,00014050,Fibrosis,0,0,0,0,1,0,images_007,PA
+00010409_000.png,00010409,Fibrosis,0,0,0,0,1,0,images_005,PA
+00021711_014.png,00021711,Effusion|Fibrosis|Infiltration,0,0,0,0,1,0,images_010,PA
+00007730_002.png,00007730,Fibrosis,0,0,0,0,1,0,images_004,PA
+00010677_012.png,00010677,Fibrosis|Pneumothorax,0,0,0,0,1,0,images_005,AP
+00018091_008.png,00018091,Atelectasis|Fibrosis|Infiltration|Mass,1,0,0,0,1,0,images_008,PA
+00001052_002.png,00001052,Fibrosis|Infiltration,0,0,0,0,1,0,images_001,PA
+00012646_011.png,00012646,Fibrosis,0,0,0,0,1,0,images_006,PA
+00013876_004.png,00013876,Fibrosis,0,0,0,0,1,0,images_007,PA
+00026236_006.png,00026236,Fibrosis,0,0,0,0,1,0,images_011,PA
+00012570_000.png,00012570,Fibrosis,0,0,0,0,1,0,images_006,PA
+00000232_001.png,00000232,Fibrosis|Nodule|Pleural_Thickening,0,1,0,0,1,0,images_001,PA
+00016434_006.png,00016434,Fibrosis,0,0,0,0,1,0,images_008,PA
+00017991_007.png,00017991,Fibrosis|Pleural_Thickening,0,0,0,0,1,0,images_008,PA
+00005923_000.png,00005923,Fibrosis,0,0,0,0,1,0,images_003,PA
+00017166_000.png,00017166,Fibrosis,0,0,0,0,1,0,images_008,PA
+00007034_076.png,00007034,Fibrosis|Pleural_Thickening|Pneumothorax,0,0,0,0,1,0,images_004,AP
+00000359_008.png,00000359,Fibrosis,0,0,0,0,1,0,images_001,PA
+00002227_002.png,00002227,Effusion|Fibrosis,0,0,0,0,1,0,images_002,PA
+00003348_006.png,00003348,Fibrosis,0,0,0,0,1,0,images_002,PA
+00001052_003.png,00001052,Fibrosis|Nodule,0,1,0,0,1,0,images_001,PA
+00007894_001.png,00007894,Fibrosis|Mass,1,0,0,0,1,0,images_004,PA
+00006553_001.png,00006553,Fibrosis,0,0,0,0,1,0,images_003,PA
+00012232_000.png,00012232,Fibrosis,0,0,0,0,1,0,images_006,PA
+00022253_000.png,00022253,Fibrosis,0,0,0,0,1,0,images_010,PA
+00007317_019.png,00007317,Fibrosis,0,0,0,0,1,0,images_004,PA
+00026057_001.png,00026057,Effusion|Fibrosis|Infiltration,0,0,0,0,1,0,images_011,AP
+00007894_002.png,00007894,Fibrosis|Infiltration,0,0,0,0,1,0,images_004,PA
+00026337_006.png,00026337,Fibrosis,0,0,0,0,1,0,images_011,PA
+00021007_000.png,00021007,Atelectasis|Effusion|Fibrosis,0,0,0,0,1,0,images_010,PA
+00017858_002.png,00017858,Fibrosis|Infiltration,0,0,0,0,1,0,images_008,AP
+00017199_001.png,00017199,Fibrosis,0,0,0,0,1,0,images_008,PA
+00017199_009.png,00017199,Fibrosis|Pleural_Thickening,0,0,0,0,1,0,images_008,PA
+00019088_001.png,00019088,Fibrosis|Mass,1,0,0,0,1,0,images_009,AP
+00007914_008.png,00007914,Fibrosis,0,0,0,0,1,0,images_004,PA
+00006716_000.png,00006716,Fibrosis|Mass,1,0,0,0,1,0,images_004,PA
+00009542_000.png,00009542,Atelectasis|Fibrosis|Infiltration|Nodule,0,1,0,0,1,0,images_005,PA
+00013534_010.png,00013534,Atelectasis|Effusion|Fibrosis|Pneumothorax,0,0,0,0,1,0,images_006,PA
+00007894_006.png,00007894,Fibrosis,0,0,0,0,1,0,images_004,PA
+00000672_000.png,00000672,Fibrosis,0,0,0,0,1,0,images_001,PA
+00013884_003.png,00013884,Fibrosis,0,0,0,0,1,0,images_007,PA
+00005612_009.png,00005612,Fibrosis,0,0,0,0,1,0,images_003,PA
+00002738_000.png,00002738,Fibrosis,0,0,0,0,1,0,images_002,PA
+00005138_014.png,00005138,Atelectasis|Fibrosis,0,0,0,0,1,0,images_003,PA
+00009329_000.png,00009329,Fibrosis,0,0,0,0,1,0,images_005,PA
+00008806_001.png,00008806,Fibrosis,0,0,0,0,1,0,images_004,PA
+00014849_003.png,00014849,Atelectasis|Emphysema|Fibrosis|Infiltration,0,0,0,0,1,0,images_007,AP
+00006787_000.png,00006787,Fibrosis,0,0,0,0,1,0,images_004,PA
+00010038_001.png,00010038,Fibrosis,0,0,0,0,1,0,images_005,PA
+00020471_005.png,00020471,Fibrosis|Nodule,0,1,0,0,1,0,images_009,PA
+00011742_000.png,00011742,Atelectasis|Fibrosis,0,0,0,0,1,0,images_006,PA
+00000159_000.png,00000159,Fibrosis,0,0,0,0,1,0,images_001,PA
+00007914_014.png,00007914,Fibrosis|Infiltration|Nodule,0,1,0,0,1,0,images_004,PA
+00002537_003.png,00002537,Fibrosis|Infiltration,0,0,0,0,1,0,images_002,PA
+00016413_000.png,00016413,Fibrosis,0,0,0,0,1,0,images_008,AP
+00000938_001.png,00000938,Fibrosis,0,0,0,0,1,0,images_001,PA
+00011243_000.png,00011243,Fibrosis,0,0,0,0,1,0,images_005,PA
+00016933_000.png,00016933,Fibrosis,0,0,0,0,1,0,images_008,PA
+00014849_009.png,00014849,Atelectasis|Fibrosis|Pleural_Thickening,0,0,0,0,1,0,images_007,PA
+00017858_005.png,00017858,Fibrosis|Infiltration,0,0,0,0,1,0,images_008,AP
+00014790_020.png,00014790,Atelectasis|Effusion|Fibrosis|Pleural_Thickening,0,0,0,0,1,0,images_007,PA
+00026243_000.png,00026243,No Finding,0,0,0,0,0,1,images_011,PA
+00021223_000.png,00021223,No Finding,0,0,0,0,0,1,images_010,PA
+00015929_009.png,00015929,No Finding,0,0,0,0,0,1,images_007,AP
+00030644_000.png,00030644,No Finding,0,0,0,0,0,1,images_012,PA
+00009241_000.png,00009241,No Finding,0,0,0,0,0,1,images_005,PA
+00020434_003.png,00020434,No Finding,0,0,0,0,0,1,images_009,PA
+00022735_004.png,00022735,No Finding,0,0,0,0,0,1,images_010,PA
+00010512_007.png,00010512,No Finding,0,0,0,0,0,1,images_005,PA
+00010343_001.png,00010343,No Finding,0,0,0,0,0,1,images_005,PA
+00001951_007.png,00001951,No Finding,0,0,0,0,0,1,images_002,AP
+00009996_005.png,00009996,No Finding,0,0,0,0,0,1,images_005,PA
+00012141_024.png,00012141,No Finding,0,0,0,0,0,1,images_006,AP
+00000038_002.png,00000038,No Finding,0,0,0,0,0,1,images_001,PA
+00008320_000.png,00008320,No Finding,0,0,0,0,0,1,images_004,PA
+00017537_004.png,00017537,No Finding,0,0,0,0,0,1,images_008,PA
+00019150_020.png,00019150,No Finding,0,0,0,0,0,1,images_009,PA
+00006992_000.png,00006992,No Finding,0,0,0,0,0,1,images_004,PA
+00003276_002.png,00003276,No Finding,0,0,0,0,0,1,images_002,PA
+00014058_008.png,00014058,No Finding,0,0,0,0,0,1,images_007,PA
+00002962_000.png,00002962,No Finding,0,0,0,0,0,1,images_002,PA
+00002064_006.png,00002064,No Finding,0,0,0,0,0,1,images_002,PA
+00012782_001.png,00012782,No Finding,0,0,0,0,0,1,images_006,PA
+00015183_000.png,00015183,No Finding,0,0,0,0,0,1,images_007,PA
+00018182_014.png,00018182,No Finding,0,0,0,0,0,1,images_008,PA
+00013489_000.png,00013489,No Finding,0,0,0,0,0,1,images_006,PA
+00020967_004.png,00020967,No Finding,0,0,0,0,0,1,images_010,AP
+00008541_002.png,00008541,No Finding,0,0,0,0,0,1,images_004,AP
+00012869_000.png,00012869,No Finding,0,0,0,0,0,1,images_006,PA
+00023953_000.png,00023953,No Finding,0,0,0,0,0,1,images_010,PA
+00029946_000.png,00029946,No Finding,0,0,0,0,0,1,images_012,PA
+00010726_003.png,00010726,No Finding,0,0,0,0,0,1,images_005,PA
+00008842_000.png,00008842,No Finding,0,0,0,0,0,1,images_004,PA
+00001787_004.png,00001787,No Finding,0,0,0,0,0,1,images_002,AP
+00018429_002.png,00018429,No Finding,0,0,0,0,0,1,images_009,PA
+00011575_001.png,00011575,No Finding,0,0,0,0,0,1,images_006,AP
+00019143_003.png,00019143,No Finding,0,0,0,0,0,1,images_009,AP
+00000463_001.png,00000463,No Finding,0,0,0,0,0,1,images_001,PA
+00023211_001.png,00023211,No Finding,0,0,0,0,0,1,images_010,PA
+00018356_010.png,00018356,No Finding,0,0,0,0,0,1,images_008,PA
+00028513_002.png,00028513,No Finding,0,0,0,0,0,1,images_012,PA
+00018065_002.png,00018065,No Finding,0,0,0,0,0,1,images_008,AP
+00006472_000.png,00006472,No Finding,0,0,0,0,0,1,images_003,PA
+00011932_006.png,00011932,No Finding,0,0,0,0,0,1,images_006,PA
+00030015_001.png,00030015,No Finding,0,0,0,0,0,1,images_012,PA
+00008270_015.png,00008270,No Finding,0,0,0,0,0,1,images_004,PA
+00015802_000.png,00015802,No Finding,0,0,0,0,0,1,images_007,PA
+00020459_001.png,00020459,No Finding,0,0,0,0,0,1,images_009,AP
+00016021_000.png,00016021,No Finding,0,0,0,0,0,1,images_007,PA
+00030209_000.png,00030209,No Finding,0,0,0,0,0,1,images_012,AP
+00003601_001.png,00003601,No Finding,0,0,0,0,0,1,images_002,AP
+00000545_005.png,00000545,No Finding,0,0,0,0,0,1,images_001,PA
+00021063_001.png,00021063,No Finding,0,0,0,0,0,1,images_010,PA
+00030206_004.png,00030206,No Finding,0,0,0,0,0,1,images_012,AP
+00025656_006.png,00025656,No Finding,0,0,0,0,0,1,images_011,PA
+00027931_000.png,00027931,No Finding,0,0,0,0,0,1,images_011,PA
+00019207_000.png,00019207,No Finding,0,0,0,0,0,1,images_009,AP
+00015777_000.png,00015777,No Finding,0,0,0,0,0,1,images_007,PA
+00021883_001.png,00021883,No Finding,0,0,0,0,0,1,images_010,PA
+00004652_004.png,00004652,No Finding,0,0,0,0,0,1,images_003,AP
+00013177_001.png,00013177,No Finding,0,0,0,0,0,1,images_006,PA
+00011973_008.png,00011973,No Finding,0,0,0,0,0,1,images_006,PA
+00022250_000.png,00022250,No Finding,0,0,0,0,0,1,images_010,PA
+00008691_003.png,00008691,No Finding,0,0,0,0,0,1,images_004,AP
+00000463_000.png,00000463,No Finding,0,0,0,0,0,1,images_001,PA
+00023012_004.png,00023012,No Finding,0,0,0,0,0,1,images_010,PA
+00012491_000.png,00012491,No Finding,0,0,0,0,0,1,images_006,PA
+00020978_005.png,00020978,No Finding,0,0,0,0,0,1,images_010,AP
+00014129_000.png,00014129,No Finding,0,0,0,0,0,1,images_007,PA
+00022800_000.png,00022800,No Finding,0,0,0,0,0,1,images_010,PA
+00002971_000.png,00002971,No Finding,0,0,0,0,0,1,images_002,PA
+00009899_001.png,00009899,No Finding,0,0,0,0,0,1,images_005,AP
+00013491_002.png,00013491,No Finding,0,0,0,0,0,1,images_006,PA
+00001772_005.png,00001772,No Finding,0,0,0,0,0,1,images_002,PA
+00020524_016.png,00020524,No Finding,0,0,0,0,0,1,images_009,PA
+00019907_000.png,00019907,No Finding,0,0,0,0,0,1,images_009,PA
+00017941_010.png,00017941,No Finding,0,0,0,0,0,1,images_008,AP
+00017637_004.png,00017637,No Finding,0,0,0,0,0,1,images_008,AP
+00010790_006.png,00010790,No Finding,0,0,0,0,0,1,images_005,AP
+00018223_002.png,00018223,No Finding,0,0,0,0,0,1,images_008,PA
+00021626_004.png,00021626,No Finding,0,0,0,0,0,1,images_010,AP
+00027676_001.png,00027676,No Finding,0,0,0,0,0,1,images_011,AP
+00009699_000.png,00009699,No Finding,0,0,0,0,0,1,images_005,PA
+00001724_004.png,00001724,No Finding,0,0,0,0,0,1,images_002,PA
+00018069_000.png,00018069,No Finding,0,0,0,0,0,1,images_008,AP
+00023688_003.png,00023688,No Finding,0,0,0,0,0,1,images_010,PA
+00020978_007.png,00020978,No Finding,0,0,0,0,0,1,images_010,AP
+00004652_009.png,00004652,No Finding,0,0,0,0,0,1,images_003,AP
+00008060_000.png,00008060,No Finding,0,0,0,0,0,1,images_004,PA
+00010887_019.png,00010887,No Finding,0,0,0,0,0,1,images_005,AP
+00004962_000.png,00004962,No Finding,0,0,0,0,0,1,images_003,AP
+00012108_000.png,00012108,No Finding,0,0,0,0,0,1,images_006,AP
+00012267_000.png,00012267,No Finding,0,0,0,0,0,1,images_006,PA
+00013850_000.png,00013850,No Finding,0,0,0,0,0,1,images_007,PA
+00018507_008.png,00018507,No Finding,0,0,0,0,0,1,images_009,PA
+00012414_000.png,00012414,No Finding,0,0,0,0,0,1,images_006,PA
+00008707_009.png,00008707,No Finding,0,0,0,0,0,1,images_004,AP
+00027254_000.png,00027254,No Finding,0,0,0,0,0,1,images_011,PA
+00019863_007.png,00019863,No Finding,0,0,0,0,0,1,images_009,AP
+00007197_000.png,00007197,No Finding,0,0,0,0,0,1,images_004,PA
+00002995_000.png,00002995,No Finding,0,0,0,0,0,1,images_002,PA
+00011771_003.png,00011771,No Finding,0,0,0,0,0,1,images_006,PA
+00029431_002.png,00029431,No Finding,0,0,0,0,0,1,images_012,AP
+00026469_008.png,00026469,No Finding,0,0,0,0,0,1,images_011,AP
+00001342_001.png,00001342,No Finding,0,0,0,0,0,1,images_002,PA
+00005532_034.png,00005532,No Finding,0,0,0,0,0,1,images_003,AP
+00013723_001.png,00013723,No Finding,0,0,0,0,0,1,images_006,PA
+00012957_004.png,00012957,No Finding,0,0,0,0,0,1,images_006,AP
+00028122_002.png,00028122,No Finding,0,0,0,0,0,1,images_011,PA
+00029131_000.png,00029131,No Finding,0,0,0,0,0,1,images_012,AP
+00005895_002.png,00005895,No Finding,0,0,0,0,0,1,images_003,AP
+00014013_000.png,00014013,No Finding,0,0,0,0,0,1,images_007,AP
+00001384_000.png,00001384,No Finding,0,0,0,0,0,1,images_002,PA
+00023128_029.png,00023128,No Finding,0,0,0,0,0,1,images_010,PA
+00000798_023.png,00000798,No Finding,0,0,0,0,0,1,images_001,AP
+00022904_000.png,00022904,No Finding,0,0,0,0,0,1,images_010,PA
+00005730_001.png,00005730,No Finding,0,0,0,0,0,1,images_003,AP
+00011753_001.png,00011753,No Finding,0,0,0,0,0,1,images_006,PA
+00018253_030.png,00018253,No Finding,0,0,0,0,0,1,images_008,AP
+00025666_000.png,00025666,No Finding,0,0,0,0,0,1,images_011,PA
+00000791_000.png,00000791,No Finding,0,0,0,0,0,1,images_001,PA
+00003861_001.png,00003861,No Finding,0,0,0,0,0,1,images_002,PA
+00019879_000.png,00019879,No Finding,0,0,0,0,0,1,images_009,PA
+00010092_033.png,00010092,No Finding,0,0,0,0,0,1,images_005,PA
+00011657_001.png,00011657,No Finding,0,0,0,0,0,1,images_006,PA
+00011997_002.png,00011997,No Finding,0,0,0,0,0,1,images_006,AP
+00003127_000.png,00003127,No Finding,0,0,0,0,0,1,images_002,PA
+00027213_002.png,00027213,No Finding,0,0,0,0,0,1,images_011,PA
+00029201_001.png,00029201,No Finding,0,0,0,0,0,1,images_012,PA
+00018335_002.png,00018335,No Finding,0,0,0,0,0,1,images_008,PA
+00016315_004.png,00016315,No Finding,0,0,0,0,0,1,images_008,PA
+00023703_001.png,00023703,No Finding,0,0,0,0,0,1,images_010,PA
+00013849_019.png,00013849,No Finding,0,0,0,0,0,1,images_007,AP
+00021013_000.png,00021013,No Finding,0,0,0,0,0,1,images_010,PA
+00002327_000.png,00002327,No Finding,0,0,0,0,0,1,images_002,PA
+00009669_007.png,00009669,No Finding,0,0,0,0,0,1,images_005,AP
+00017199_004.png,00017199,No Finding,0,0,0,0,0,1,images_008,PA
+00002841_002.png,00002841,No Finding,0,0,0,0,0,1,images_002,PA
+00007301_001.png,00007301,No Finding,0,0,0,0,0,1,images_004,AP
+00014756_003.png,00014756,No Finding,0,0,0,0,0,1,images_007,AP
+00005291_000.png,00005291,No Finding,0,0,0,0,0,1,images_003,PA
+00000171_000.png,00000171,No Finding,0,0,0,0,0,1,images_001,PA
+00013073_008.png,00013073,No Finding,0,0,0,0,0,1,images_006,PA
+00002376_000.png,00002376,No Finding,0,0,0,0,0,1,images_002,PA
+00001241_000.png,00001241,No Finding,0,0,0,0,0,1,images_001,PA
+00006972_004.png,00006972,No Finding,0,0,0,0,0,1,images_004,AP
+00017637_000.png,00017637,No Finding,0,0,0,0,0,1,images_008,PA
+00010089_002.png,00010089,No Finding,0,0,0,0,0,1,images_005,PA
+00022699_000.png,00022699,No Finding,0,0,0,0,0,1,images_010,PA
+00019620_000.png,00019620,No Finding,0,0,0,0,0,1,images_009,PA
+00029201_002.png,00029201,No Finding,0,0,0,0,0,1,images_012,AP
+00002632_000.png,00002632,No Finding,0,0,0,0,0,1,images_002,PA
+00015239_004.png,00015239,No Finding,0,0,0,0,0,1,images_007,AP
+00028366_002.png,00028366,No Finding,0,0,0,0,0,1,images_012,AP
+00000522_003.png,00000522,No Finding,0,0,0,0,0,1,images_001,AP
+00021222_022.png,00021222,No Finding,0,0,0,0,0,1,images_010,PA
+00004858_068.png,00004858,No Finding,0,0,0,0,0,1,images_003,PA
+00028565_000.png,00028565,No Finding,0,0,0,0,0,1,images_012,PA
+00016789_008.png,00016789,No Finding,0,0,0,0,0,1,images_008,PA
+00028220_000.png,00028220,No Finding,0,0,0,0,0,1,images_012,PA
+00028964_001.png,00028964,No Finding,0,0,0,0,0,1,images_012,AP
+00013077_002.png,00013077,No Finding,0,0,0,0,0,1,images_006,PA
+00018223_000.png,00018223,No Finding,0,0,0,0,0,1,images_008,PA
+00002704_011.png,00002704,No Finding,0,0,0,0,0,1,images_002,AP
+00013591_002.png,00013591,No Finding,0,0,0,0,0,1,images_006,PA
+00008777_003.png,00008777,No Finding,0,0,0,0,0,1,images_004,PA
+00000808_005.png,00000808,No Finding,0,0,0,0,0,1,images_001,AP
+00009702_002.png,00009702,No Finding,0,0,0,0,0,1,images_005,AP
+00012219_001.png,00012219,No Finding,0,0,0,0,0,1,images_006,PA
+00014979_001.png,00014979,No Finding,0,0,0,0,0,1,images_007,PA
+00030206_001.png,00030206,No Finding,0,0,0,0,0,1,images_012,AP
+00009332_000.png,00009332,No Finding,0,0,0,0,0,1,images_005,PA
+00002459_000.png,00002459,No Finding,0,0,0,0,0,1,images_002,PA
+00028582_003.png,00028582,No Finding,0,0,0,0,0,1,images_012,PA
+00022453_000.png,00022453,No Finding,0,0,0,0,0,1,images_010,AP
+00030532_001.png,00030532,No Finding,0,0,0,0,0,1,images_012,PA
+00007439_001.png,00007439,No Finding,0,0,0,0,0,1,images_004,AP
+00026651_000.png,00026651,No Finding,0,0,0,0,0,1,images_011,PA
+00021901_003.png,00021901,No Finding,0,0,0,0,0,1,images_010,AP
+00009090_000.png,00009090,No Finding,0,0,0,0,0,1,images_004,PA
+00022776_007.png,00022776,No Finding,0,0,0,0,0,1,images_010,AP
+00016030_005.png,00016030,No Finding,0,0,0,0,0,1,images_007,PA
+00014654_000.png,00014654,No Finding,0,0,0,0,0,1,images_007,PA
+00001067_000.png,00001067,No Finding,0,0,0,0,0,1,images_001,PA
+00017486_001.png,00017486,No Finding,0,0,0,0,0,1,images_008,PA
+00022026_000.png,00022026,No Finding,0,0,0,0,0,1,images_010,AP
+00010530_030.png,00010530,No Finding,0,0,0,0,0,1,images_005,PA
+00004887_000.png,00004887,No Finding,0,0,0,0,0,1,images_003,PA
+00019773_003.png,00019773,No Finding,0,0,0,0,0,1,images_009,PA
+00001231_001.png,00001231,No Finding,0,0,0,0,0,1,images_001,PA
+00006173_003.png,00006173,No Finding,0,0,0,0,0,1,images_003,PA
+00020939_001.png,00020939,No Finding,0,0,0,0,0,1,images_009,PA
+00015224_000.png,00015224,No Finding,0,0,0,0,0,1,images_007,AP
+00026970_002.png,00026970,No Finding,0,0,0,0,0,1,images_011,PA
+00012400_000.png,00012400,No Finding,0,0,0,0,0,1,images_006,PA
+00018507_000.png,00018507,No Finding,0,0,0,0,0,1,images_009,PA
+00013815_000.png,00013815,No Finding,0,0,0,0,0,1,images_007,PA
+00010478_000.png,00010478,No Finding,0,0,0,0,0,1,images_005,PA
+00004605_008.png,00004605,No Finding,0,0,0,0,0,1,images_003,AP
+00011859_015.png,00011859,No Finding,0,0,0,0,0,1,images_006,AP
+00001507_002.png,00001507,No Finding,0,0,0,0,0,1,images_002,PA
+00006679_006.png,00006679,No Finding,0,0,0,0,0,1,images_004,PA
+00020635_000.png,00020635,No Finding,0,0,0,0,0,1,images_009,PA
+00004168_009.png,00004168,No Finding,0,0,0,0,0,1,images_003,AP
+00007377_000.png,00007377,No Finding,0,0,0,0,0,1,images_004,PA
+00026906_001.png,00026906,No Finding,0,0,0,0,0,1,images_011,AP
+00007869_000.png,00007869,No Finding,0,0,0,0,0,1,images_004,PA
+00003657_000.png,00003657,No Finding,0,0,0,0,0,1,images_002,PA
+00014470_001.png,00014470,No Finding,0,0,0,0,0,1,images_007,AP
+00008489_004.png,00008489,No Finding,0,0,0,0,0,1,images_004,AP
+00019067_000.png,00019067,No Finding,0,0,0,0,0,1,images_009,PA
+00007961_000.png,00007961,No Finding,0,0,0,0,0,1,images_004,PA
+00026349_001.png,00026349,No Finding,0,0,0,0,0,1,images_011,PA
+00012697_006.png,00012697,No Finding,0,0,0,0,0,1,images_006,PA
+00017961_008.png,00017961,No Finding,0,0,0,0,0,1,images_008,PA
+00003791_002.png,00003791,No Finding,0,0,0,0,0,1,images_002,PA
+00009894_004.png,00009894,No Finding,0,0,0,0,0,1,images_005,PA
+00021381_011.png,00021381,No Finding,0,0,0,0,0,1,images_010,AP
+00029521_000.png,00029521,No Finding,0,0,0,0,0,1,images_012,PA
+00020675_001.png,00020675,No Finding,0,0,0,0,0,1,images_009,PA
+00022684_006.png,00022684,No Finding,0,0,0,0,0,1,images_010,PA
+00002111_015.png,00002111,No Finding,0,0,0,0,0,1,images_002,PA
+00018182_003.png,00018182,No Finding,0,0,0,0,0,1,images_008,PA
+00019399_001.png,00019399,No Finding,0,0,0,0,0,1,images_009,AP
+00003914_005.png,00003914,No Finding,0,0,0,0,0,1,images_002,PA
+00011973_013.png,00011973,No Finding,0,0,0,0,0,1,images_006,AP
+00015018_007.png,00015018,No Finding,0,0,0,0,0,1,images_007,AP
+00021201_087.png,00021201,No Finding,0,0,0,0,0,1,images_010,AP
+00002359_012.png,00002359,No Finding,0,0,0,0,0,1,images_002,AP
+00022221_000.png,00022221,No Finding,0,0,0,0,0,1,images_010,PA
+00008465_003.png,00008465,No Finding,0,0,0,0,0,1,images_004,PA
+00024015_000.png,00024015,No Finding,0,0,0,0,0,1,images_010,PA
+00010045_000.png,00010045,No Finding,0,0,0,0,0,1,images_005,PA
+00006964_008.png,00006964,No Finding,0,0,0,0,0,1,images_004,PA
+00015022_000.png,00015022,No Finding,0,0,0,0,0,1,images_007,PA
+00008806_005.png,00008806,No Finding,0,0,0,0,0,1,images_004,PA
+00008465_005.png,00008465,No Finding,0,0,0,0,0,1,images_004,PA
+00019176_043.png,00019176,No Finding,0,0,0,0,0,1,images_009,AP
+00019024_001.png,00019024,No Finding,0,0,0,0,0,1,images_009,PA
+00008270_017.png,00008270,No Finding,0,0,0,0,0,1,images_004,PA
+00019281_000.png,00019281,No Finding,0,0,0,0,0,1,images_009,PA
+00025866_000.png,00025866,No Finding,0,0,0,0,0,1,images_011,PA
+00000265_003.png,00000265,No Finding,0,0,0,0,0,1,images_001,PA
+00022699_008.png,00022699,No Finding,0,0,0,0,0,1,images_010,PA
+00026086_004.png,00026086,No Finding,0,0,0,0,0,1,images_011,PA
+00007511_000.png,00007511,No Finding,0,0,0,0,0,1,images_004,PA
+00000080_002.png,00000080,No Finding,0,0,0,0,0,1,images_001,PA
+00008625_001.png,00008625,No Finding,0,0,0,0,0,1,images_004,AP
+00019847_004.png,00019847,No Finding,0,0,0,0,0,1,images_009,AP
+00012322_003.png,00012322,No Finding,0,0,0,0,0,1,images_006,PA
+00010599_000.png,00010599,No Finding,0,0,0,0,0,1,images_005,PA
+00027213_079.png,00027213,No Finding,0,0,0,0,0,1,images_011,AP
+00006878_000.png,00006878,No Finding,0,0,0,0,0,1,images_004,PA
+00002175_000.png,00002175,No Finding,0,0,0,0,0,1,images_002,PA
+00013662_030.png,00013662,No Finding,0,0,0,0,0,1,images_006,PA
+00022967_000.png,00022967,No Finding,0,0,0,0,0,1,images_010,PA
+00021572_021.png,00021572,No Finding,0,0,0,0,0,1,images_010,AP
+00028146_000.png,00028146,No Finding,0,0,0,0,0,1,images_011,PA
+00018217_006.png,00018217,No Finding,0,0,0,0,0,1,images_008,AP
+00027980_001.png,00027980,No Finding,0,0,0,0,0,1,images_011,AP
+00016191_006.png,00016191,No Finding,0,0,0,0,0,1,images_008,PA
+00020978_010.png,00020978,No Finding,0,0,0,0,0,1,images_010,AP
+00005579_001.png,00005579,No Finding,0,0,0,0,0,1,images_003,PA
+00002478_002.png,00002478,No Finding,0,0,0,0,0,1,images_002,PA
+00027093_004.png,00027093,No Finding,0,0,0,0,0,1,images_011,AP
+00016550_003.png,00016550,No Finding,0,0,0,0,0,1,images_008,PA
+00014586_001.png,00014586,No Finding,0,0,0,0,0,1,images_007,AP
+00030059_003.png,00030059,No Finding,0,0,0,0,0,1,images_012,AP
+00007604_000.png,00007604,No Finding,0,0,0,0,0,1,images_004,PA
+00002617_000.png,00002617,No Finding,0,0,0,0,0,1,images_002,PA
+00003388_000.png,00003388,No Finding,0,0,0,0,0,1,images_002,PA
+00005759_018.png,00005759,No Finding,0,0,0,0,0,1,images_003,AP
+00028817_000.png,00028817,No Finding,0,0,0,0,0,1,images_012,PA
+00019765_007.png,00019765,No Finding,0,0,0,0,0,1,images_009,PA
+00010481_029.png,00010481,No Finding,0,0,0,0,0,1,images_005,PA
+00015070_003.png,00015070,No Finding,0,0,0,0,0,1,images_007,AP
+00028304_003.png,00028304,No Finding,0,0,0,0,0,1,images_012,AP
+00026105_000.png,00026105,No Finding,0,0,0,0,0,1,images_011,PA
+00009839_000.png,00009839,No Finding,0,0,0,0,0,1,images_005,AP
+00001653_001.png,00001653,No Finding,0,0,0,0,0,1,images_002,PA
+00017661_001.png,00017661,No Finding,0,0,0,0,0,1,images_008,AP
+00008458_000.png,00008458,No Finding,0,0,0,0,0,1,images_004,PA
+00006717_001.png,00006717,No Finding,0,0,0,0,0,1,images_004,PA
+00010481_018.png,00010481,No Finding,0,0,0,0,0,1,images_005,PA
+00007275_000.png,00007275,No Finding,0,0,0,0,0,1,images_004,PA
+00017920_004.png,00017920,No Finding,0,0,0,0,0,1,images_008,AP
+00004134_001.png,00004134,No Finding,0,0,0,0,0,1,images_003,PA
+00006838_000.png,00006838,No Finding,0,0,0,0,0,1,images_004,AP
+00000662_005.png,00000662,No Finding,0,0,0,0,0,1,images_001,PA
+00016404_000.png,00016404,No Finding,0,0,0,0,0,1,images_008,PA
+00018175_006.png,00018175,No Finding,0,0,0,0,0,1,images_008,AP
+00002824_001.png,00002824,No Finding,0,0,0,0,0,1,images_002,PA
+00012721_000.png,00012721,No Finding,0,0,0,0,0,1,images_006,PA
+00012646_014.png,00012646,No Finding,0,0,0,0,0,1,images_006,PA
+00006966_000.png,00006966,No Finding,0,0,0,0,0,1,images_004,PA
+00000480_000.png,00000480,No Finding,0,0,0,0,0,1,images_001,PA
+00028485_008.png,00028485,No Finding,0,0,0,0,0,1,images_012,PA
+00007441_007.png,00007441,No Finding,0,0,0,0,0,1,images_004,AP
+00012993_002.png,00012993,No Finding,0,0,0,0,0,1,images_006,AP
+00004605_014.png,00004605,No Finding,0,0,0,0,0,1,images_003,PA
+00025303_033.png,00025303,No Finding,0,0,0,0,0,1,images_011,PA
+00029375_000.png,00029375,No Finding,0,0,0,0,0,1,images_012,PA
+00020525_001.png,00020525,No Finding,0,0,0,0,0,1,images_009,PA
+00013575_005.png,00013575,No Finding,0,0,0,0,0,1,images_006,AP
+00008938_000.png,00008938,No Finding,0,0,0,0,0,1,images_004,PA
+00002359_018.png,00002359,No Finding,0,0,0,0,0,1,images_002,AP
+00008184_003.png,00008184,No Finding,0,0,0,0,0,1,images_004,PA
+00010291_000.png,00010291,No Finding,0,0,0,0,0,1,images_005,PA
